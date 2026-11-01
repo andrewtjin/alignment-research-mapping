@@ -1,0 +1,32 @@
+source,paper_count,our_count,diff,analysis_count,note
+alignmentforum.org,2138,2138,0,2127,"our_count = raw v1 AF records; analysis_count = non-event after 1 exact duplicate (the 2022 main set's AF posts); af_2022 (<=2022-03-21, non-event) = 2001; 126 AF posts dated after 2022-03-21; events: {'tag': 1, 'title_only': 5, 'url_only': 4, 'total': 10}"
+lesswrong.com,28252,28259,7,26535,"our_count = raw v1 LW records (28259, 1 exact duplicate); analysis_count = lw_baseline (non-event); events: {'tag': 129, 'title_only': 5, 'url_only': 1589, 'total': 1723}; no AF post ids in LW"
+arXiv AI alignment research (level-0),707,603,-104,602,"citation_level=0 & confidence_score==1.0 (curated, unscored); alignment_text {'pos': 602}"
+arXiv AI research (level-1),1679,1966,287,1966,"citation_level=1 (confidence_score=0, alignment_text=unlabeled); arXiv total 7010 (dedup) vs paper 707+1679+4621=7007"
+arXiv.org/search/?query=quantum,1000,1000,0,1000,"not shipped in v1.0; re-collected in data/interim/quantum_baseline_2022.parquet: the 1,000 most recent primary quant-ph papers mentioning 'quantum' published before 2022-06-01 (2022-04-08 to 2022-05-31)"
+arXiv.org/list/cs.AI (filtered),4621,4443,-178,4442,"citation_level=0 & 0<confidence_score<1 (classifier scores 0.7482-0.9997, 27 below 0.75); alignment_text {'unlabeled': 3968, 'pos': 356, 'neg': 118}"
+books (available upon request),23,23,0,23,
+aiimpacts.org,227,227,0,227,
+aipulse.org,23,23,0,23,
+aisafety.camp,8,8,0,8,
+carado.moe,59,59,0,59,
+cold-takes.com,111,111,0,97,"raw 111; analysis_count without exact duplicates (blank title, same URL and text)"
+deepmindsafetyresearch.medium.com,10,10,0,10,
+generative.ink,17,17,0,17,
+gwern.net,7,7,0,7,
+intelligence.org,479,479,0,479,
+jsteinhardt.wordpress.com,39,39,0,39,
+qualiacomputing.com,278,278,0,278,
+vkrakovna.wordpress.com,43,43,0,43,
+waitbutwhy.com,2,2,0,2,
+yudkowsky.net,23,23,0,23,
+alignment newsletter summaries,420,420,0,420,no standalone records in v1.0; count = records carrying alignment_newsletter metadata
+pdf-only articles,323,322,-1,322,nonarxiv_papers + reports; 'manual' (1) would make 323
+distill.pub,49,49,0,49,
+youtube.com playlists,457,457,0,457,
+assorted transcripts,25,25,0,25,
+interviews with AI researchers,12,12,0,12,
+arbital.com,223,223,0,223,
+lesswrong.com (Concepts Portal),227,220,-7,220,records with no source field and greaterwrong.com URLs
+stampy.ai,132,132,0,132,
+v1 records not in any Table 1 row,,2,,2,curriculum=1; manual=1

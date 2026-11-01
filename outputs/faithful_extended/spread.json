@@ -1,0 +1,733 @@
+{
+  "representation": "768-d SPECTER embeddings; k=5 k-means labels of the extended fit (random_state=42, n_init=10); also the elbow-k partition (k=7, the max-chord knee of the extended elbow)",
+  "years": [
+    2015,
+    2026
+  ],
+  "definitions": {
+    "entropy": "Shannon entropy of the year's k=5 cluster distribution / ln(5)",
+    "clusters_ge_5pct": "number of the k=5 clusters holding at least 5% of the year's documents",
+    "elbow_k:entropy": "the same entropy for the k=7 (elbow) partition / ln(7)",
+    "elbow_k:clusters_ge_5pct": "clusters of the k=7 partition holding at least 5% of the year's documents",
+    "centroid_distance": "mean of 1 - cos(x, mean of the year's raw vectors)",
+    "pairwise_distance": "mean pairwise 1 - cos over n=325 random docs per year (n = smallest yearly count), 50 draws",
+    "per_group": "same measures within AF, LW+EA and arXiv; pairwise on n=58 per group-year (smallest group-year count >= 30; group-years below n are left out)",
+    "fixed_source_mix": "entropy of the year's per-group cluster distributions mixed with pooled 2015-2026 group weights; distances on samples of 58 docs from each group (years where a group has fewer are left out)"
+  },
+  "entropy_ceiling_note": "Normalized entropy over k=5 clusters is already near its ceiling of 1 (all 5 clusters equally large): it averages 0.93 over 2023-2026 (highest year 0.96), so it can rise by at most 0.07 and shows little about whether topics spread further. The number of clusters holding >= 5% of a year and the elbow-k entropy are reported for that reason; the embedding distances do not depend on k.",
+  "n_pair": 325,
+  "n_per_group": 58,
+  "reps": 50,
+  "pooled_group_weights": {
+    "AF": 0.1196,
+    "LW+EA": 0.2408,
+    "arXiv": 0.6396
+  },
+  "summary_2015_2022_vs_2023_2026": {
+    "entropy": {
+      "all": {
+        "before": 0.8585,
+        "after": 0.9294,
+        "change": 0.0709
+      },
+      "2022_vs_2026": {
+        "before": 0.9259,
+        "after": 0.9398,
+        "change": 0.0139
+      },
+      "fixed_source_mix": {
+        "before": 0.9058,
+        "after": 0.9468,
+        "change": 0.041
+      },
+      "AF": {
+        "before": 0.6575,
+        "after": 0.8893,
+        "change": 0.2318
+      },
+      "LW+EA": {
+        "before": 0.564,
+        "after": 0.6587,
+        "change": 0.0946
+      },
+      "arXiv": {
+        "before": 0.8701,
+        "after": 0.9098,
+        "change": 0.0397
+      }
+    },
+    "centroid_distance": {
+      "all": {
+        "before": 0.1594,
+        "after": 0.1515,
+        "change": -0.0079
+      },
+      "2022_vs_2026": {
+        "before": 0.1575,
+        "after": 0.1421,
+        "change": -0.0153
+      },
+      "fixed_source_mix": {
+        "before": 0.1496,
+        "after": 0.1458,
+        "change": -0.0038
+      },
+      "AF": {
+        "before": 0.1281,
+        "after": 0.136,
+        "change": 0.0079
+      },
+      "LW+EA": {
+        "before": 0.1233,
+        "after": 0.1261,
+        "change": 0.0029
+      },
+      "arXiv": {
+        "before": 0.1692,
+        "after": 0.1569,
+        "change": -0.0123
+      }
+    },
+    "pairwise_distance": {
+      "all": {
+        "before": 0.2936,
+        "after": 0.2798,
+        "change": -0.0137
+      },
+      "2022_vs_2026": {
+        "before": 0.2905,
+        "after": 0.2646,
+        "change": -0.026
+      },
+      "fixed_source_mix": {
+        "before": 0.2783,
+        "after": 0.2718,
+        "change": -0.0065
+      },
+      "AF": {
+        "before": 0.2408,
+        "after": 0.2544,
+        "change": 0.0136
+      },
+      "LW+EA": {
+        "before": 0.2334,
+        "after": 0.237,
+        "change": 0.0036
+      },
+      "arXiv": {
+        "before": 0.3102,
+        "after": 0.2898,
+        "change": -0.0205
+      }
+    },
+    "clusters_ge_5pct": {
+      "all": {
+        "before": 4.625,
+        "after": 5.0,
+        "change": 0.375
+      },
+      "2022_vs_2026": {
+        "before": 5.0,
+        "after": 5.0,
+        "change": 0.0
+      }
+    },
+    "elbow_k:entropy": {
+      "all": {
+        "before": 0.8645,
+        "after": 0.9403,
+        "change": 0.0758
+      },
+      "2022_vs_2026": {
+        "before": 0.9475,
+        "after": 0.918,
+        "change": -0.0295
+      }
+    },
+    "elbow_k:clusters_ge_5pct": {
+      "all": {
+        "before": 5.25,
+        "after": 6.75,
+        "change": 1.5
+      },
+      "2022_vs_2026": {
+        "before": 6.0,
+        "after": 7.0,
+        "change": 1.0
+      }
+    }
+  },
+  "elbow_k": 7,
+  "elbow_knees": {
+    "all": 7,
+    "<=2022": 5,
+    ">=2023": 6,
+    ">=2023 subsample": 6
+  },
+  "elbow_n_docs": {
+    "all": 39979,
+    "<=2022": 11991,
+    ">=2023": 27988,
+    ">=2023 subsample": 11991
+  },
+  "elbow_inertia": {
+    "all": {
+      "1": 5619220.0,
+      "2": 5262011.5,
+      "3": 5089881.0,
+      "4": 4940678.5,
+      "5": 4807764.0,
+      "6": 4717218.0,
+      "7": 4637171.5,
+      "8": 4584697.5,
+      "9": 4539907.5,
+      "10": 4496585.5,
+      "11": 4454976.0,
+      "12": 4419402.5,
+      "13": 4388839.0,
+      "14": 4361022.0,
+      "15": 4335323.0,
+      "16": 4311180.0,
+      "17": 4287907.5,
+      "18": 4264809.5,
+      "19": 4243666.0,
+      "20": 4221453.5
+    },
+    "<=2022": {
+      "1": 1753779.0,
+      "2": 1642558.375,
+      "3": 1573042.625,
+      "4": 1510767.0,
+      "5": 1484636.0,
+      "6": 1462393.375,
+      "7": 1440838.875,
+      "8": 1424185.25,
+      "9": 1408631.625,
+      "10": 1394873.375,
+      "11": 1382807.0,
+      "12": 1372025.875,
+      "13": 1361419.0,
+      "14": 1351745.625,
+      "15": 1342627.0,
+      "16": 1333812.625,
+      "17": 1326137.5,
+      "18": 1319412.375,
+      "19": 1312936.625,
+      "20": 1306775.875
+    },
+    ">=2023": {
+      "1": 3797203.0,
+      "2": 3527297.25,
+      "3": 3390917.25,
+      "4": 3303836.75,
+      "5": 3229391.75,
+      "6": 3171963.5,
+      "7": 3129347.75,
+      "8": 3088455.75,
+      "9": 3051389.25,
+      "10": 3019188.5,
+      "11": 2993576.0,
+      "12": 2970685.5,
+      "13": 2950541.75,
+      "14": 2929583.25,
+      "15": 2914075.5,
+      "16": 2894495.5,
+      "17": 2878563.5,
+      "18": 2864004.5,
+      "19": 2848940.5,
+      "20": 2835436.0
+    },
+    ">=2023 subsample": {
+      "1": 1635509.5,
+      "2": 1519209.5,
+      "3": 1458916.125,
+      "4": 1422723.75,
+      "5": 1390376.125,
+      "6": 1365445.25,
+      "7": 1346155.25,
+      "8": 1328330.875,
+      "9": 1312974.25,
+      "10": 1299797.125,
+      "11": 1288778.0,
+      "12": 1278867.625,
+      "13": 1270983.125,
+      "14": 1262123.0,
+      "15": 1254128.5,
+      "16": 1246493.0,
+      "17": 1241393.125,
+      "18": 1233519.75,
+      "19": 1226837.75,
+      "20": 1219558.625
+    }
+  },
+  "per_year": [
+    {
+      "year": 2015,
+      "n": 325,
+      "entropy": 0.6197408084354084,
+      "clusters_ge_5pct": 5,
+      "centroid_distance": 0.14421971272548464,
+      "pairwise_distance": 0.26846284454957803,
+      "pairwise_distance_sd": 6.2803698347351e-17,
+      "cluster_shares": {
+        "1": 0.0954,
+        "2": 0.7077,
+        "3": 0.0523,
+        "4": 0.0923,
+        "6": 0.0523
+      },
+      "group_shares": {
+        "AF": 0.4923,
+        "LW+EA": 0.0831,
+        "arXiv": 0.4246
+      },
+      "AF:n": 160,
+      "AF:entropy": 0.3543719176237877,
+      "AF:centroid_distance": 0.12106335191448521,
+      "AF:pairwise_distance": 0.2290824446755266,
+      "LW+EA:n": 27,
+      "LW+EA:entropy": 0.5623789842389887,
+      "LW+EA:centroid_distance": null,
+      "LW+EA:pairwise_distance": null,
+      "arXiv:n": 138,
+      "arXiv:entropy": 0.7624282334837201,
+      "arXiv:centroid_distance": 0.16162501783851935,
+      "arXiv:pairwise_distance": 0.2992846515911281,
+      "fixedmix:entropy": 0.7617452107220317,
+      "fixedmix:centroid_distance": null,
+      "fixedmix:pairwise_distance": null,
+      "fixedmix:pairwise_distance_sd": null,
+      "elbow_k:entropy": 0.6629811054407333,
+      "elbow_k:clusters_ge_5pct": 4
+    },
+    {
+      "year": 2016,
+      "n": 396,
+      "entropy": 0.7973416001522404,
+      "clusters_ge_5pct": 4,
+      "centroid_distance": 0.16259889999914098,
+      "pairwise_distance": 0.29949172617979564,
+      "pairwise_distance_sd": 0.0020352849390376264,
+      "cluster_shares": {
+        "1": 0.2222,
+        "2": 0.5253,
+        "3": 0.1136,
+        "4": 0.0909,
+        "6": 0.048
+      },
+      "group_shares": {
+        "AF": 0.3131,
+        "LW+EA": 0.0152,
+        "arXiv": 0.6717
+      },
+      "AF:n": 124,
+      "AF:entropy": 0.5121007101445908,
+      "AF:centroid_distance": 0.13531805982811113,
+      "AF:pairwise_distance": 0.2545053819448452,
+      "LW+EA:n": 6,
+      "LW+EA:entropy": 0.279949419226045,
+      "LW+EA:centroid_distance": null,
+      "LW+EA:pairwise_distance": null,
+      "arXiv:n": 266,
+      "arXiv:entropy": 0.8527326925953698,
+      "arXiv:centroid_distance": 0.16991018945574687,
+      "arXiv:pairwise_distance": 0.30958008255878683,
+      "fixedmix:entropy": 0.9001944799169891,
+      "fixedmix:centroid_distance": null,
+      "fixedmix:pairwise_distance": null,
+      "fixedmix:pairwise_distance_sd": null,
+      "elbow_k:entropy": 0.809364452369564,
+      "elbow_k:clusters_ge_5pct": 4
+    },
+    {
+      "year": 2017,
+      "n": 574,
+      "entropy": 0.827125569131116,
+      "clusters_ge_5pct": 4,
+      "centroid_distance": 0.1595484228492642,
+      "pairwise_distance": 0.2936175926035754,
+      "pairwise_distance_sd": 0.0024758046076078775,
+      "cluster_shares": {
+        "1": 0.2561,
+        "2": 0.4721,
+        "3": 0.122,
+        "4": 0.1098,
+        "6": 0.0401
+      },
+      "group_shares": {
+        "AF": 0.2857,
+        "LW+EA": 0.0453,
+        "arXiv": 0.669
+      },
+      "AF:n": 164,
+      "AF:entropy": 0.5257742128631167,
+      "AF:centroid_distance": 0.123412264767975,
+      "AF:pairwise_distance": 0.2321601900373579,
+      "LW+EA:n": 26,
+      "LW+EA:entropy": 0.5335657289864225,
+      "LW+EA:centroid_distance": null,
+      "LW+EA:pairwise_distance": null,
+      "arXiv:n": 384,
+      "arXiv:entropy": 0.8499163986700343,
+      "arXiv:centroid_distance": 0.16716053013602017,
+      "arXiv:pairwise_distance": 0.30724581125771316,
+      "fixedmix:entropy": 0.8881379295763402,
+      "fixedmix:centroid_distance": null,
+      "fixedmix:pairwise_distance": null,
+      "fixedmix:pairwise_distance_sd": null,
+      "elbow_k:entropy": 0.8313953257149111,
+      "elbow_k:clusters_ge_5pct": 4
+    },
+    {
+      "year": 2018,
+      "n": 1056,
+      "entropy": 0.8890474973730021,
+      "clusters_ge_5pct": 4,
+      "centroid_distance": 0.15864098318690278,
+      "pairwise_distance": 0.29262672484088637,
+      "pairwise_distance_sd": 0.003100394229256219,
+      "cluster_shares": {
+        "1": 0.3343,
+        "2": 0.3153,
+        "3": 0.1884,
+        "4": 0.1212,
+        "6": 0.0407
+      },
+      "group_shares": {
+        "AF": 0.2443,
+        "LW+EA": 0.0549,
+        "arXiv": 0.7008
+      },
+      "AF:n": 258,
+      "AF:entropy": 0.7029433756244676,
+      "AF:centroid_distance": 0.12460370932402448,
+      "AF:pairwise_distance": 0.23584394111625848,
+      "LW+EA:n": 58,
+      "LW+EA:entropy": 0.5324416239609046,
+      "LW+EA:centroid_distance": 0.11145413531164665,
+      "LW+EA:pairwise_distance": 0.21417690245298077,
+      "arXiv:n": 740,
+      "arXiv:entropy": 0.849178417005915,
+      "arXiv:centroid_distance": 0.16480327955060936,
+      "arXiv:pairwise_distance": 0.30260857533394747,
+      "fixedmix:entropy": 0.9069824932120572,
+      "fixedmix:centroid_distance": 0.1434588372748506,
+      "fixedmix:pairwise_distance": 0.2678667292796236,
+      "fixedmix:pairwise_distance_sd": 0.004427819449395459,
+      "elbow_k:entropy": 0.877681315126,
+      "elbow_k:clusters_ge_5pct": 5
+    },
+    {
+      "year": 2019,
+      "n": 1314,
+      "entropy": 0.916963042539782,
+      "clusters_ge_5pct": 5,
+      "centroid_distance": 0.15845420795606868,
+      "pairwise_distance": 0.2921863193043068,
+      "pairwise_distance_sd": 0.004216831763118995,
+      "cluster_shares": {
+        "1": 0.3166,
+        "2": 0.2976,
+        "3": 0.1796,
+        "4": 0.1537,
+        "6": 0.0525
+      },
+      "group_shares": {
+        "AF": 0.2884,
+        "LW+EA": 0.0464,
+        "arXiv": 0.6651
+      },
+      "AF:n": 379,
+      "AF:entropy": 0.7532386875428285,
+      "AF:centroid_distance": 0.12554934728813316,
+      "AF:pairwise_distance": 0.23632852406960253,
+      "LW+EA:n": 61,
+      "LW+EA:entropy": 0.6198061975374711,
+      "LW+EA:centroid_distance": 0.12009177906697721,
+      "LW+EA:pairwise_distance": 0.22992488247744572,
+      "arXiv:n": 874,
+      "arXiv:entropy": 0.8805901744642395,
+      "arXiv:centroid_distance": 0.16487121985825845,
+      "arXiv:pairwise_distance": 0.3033721836342323,
+      "fixedmix:entropy": 0.9405120426814434,
+      "fixedmix:centroid_distance": 0.14800186032147525,
+      "fixedmix:pairwise_distance": 0.27567640209836436,
+      "fixedmix:pairwise_distance_sd": 0.0035248367396889637,
+      "elbow_k:entropy": 0.9005431493219092,
+      "elbow_k:clusters_ge_5pct": 6
+    },
+    {
+      "year": 2020,
+      "n": 1806,
+      "entropy": 0.9427504999427075,
+      "clusters_ge_5pct": 5,
+      "centroid_distance": 0.16458456082787637,
+      "pairwise_distance": 0.3018554935901636,
+      "pairwise_distance_sd": 0.0036374127159591804,
+      "cluster_shares": {
+        "1": 0.2824,
+        "2": 0.2807,
+        "3": 0.1827,
+        "4": 0.1888,
+        "6": 0.0653
+      },
+      "group_shares": {
+        "AF": 0.2431,
+        "LW+EA": 0.0963,
+        "arXiv": 0.6606
+      },
+      "AF:n": 439,
+      "AF:entropy": 0.7645486370303846,
+      "AF:centroid_distance": 0.13260309057992642,
+      "AF:pairwise_distance": 0.2471250949313223,
+      "LW+EA:n": 174,
+      "LW+EA:entropy": 0.6964463058039463,
+      "LW+EA:centroid_distance": 0.12777430885091323,
+      "LW+EA:pairwise_distance": 0.23973365982253944,
+      "arXiv:n": 1193,
+      "arXiv:entropy": 0.9156872980579662,
+      "arXiv:centroid_distance": 0.1713843432025126,
+      "arXiv:pairwise_distance": 0.31568890649358805,
+      "fixedmix:entropy": 0.9478331358585066,
+      "fixedmix:centroid_distance": 0.15119355763618353,
+      "fixedmix:pairwise_distance": 0.2811287756252817,
+      "fixedmix:pairwise_distance_sd": 0.005666070148175146,
+      "elbow_k:entropy": 0.9376856464372048,
+      "elbow_k:clusters_ge_5pct": 7
+    },
+    {
+      "year": 2021,
+      "n": 2348,
+      "entropy": 0.9490251872335288,
+      "clusters_ge_5pct": 5,
+      "centroid_distance": 0.1695279830567084,
+      "pairwise_distance": 0.30968789856253315,
+      "pairwise_distance_sd": 0.003714735819375102,
+      "cluster_shares": {
+        "1": 0.2509,
+        "2": 0.2351,
+        "3": 0.253,
+        "4": 0.2002,
+        "6": 0.0609
+      },
+      "group_shares": {
+        "AF": 0.2227,
+        "LW+EA": 0.1099,
+        "arXiv": 0.6674
+      },
+      "AF:n": 523,
+      "AF:entropy": 0.8145759113037837,
+      "AF:centroid_distance": 0.1302242444889757,
+      "AF:pairwise_distance": 0.24367243332030558,
+      "LW+EA:n": 258,
+      "LW+EA:entropy": 0.6296209012351355,
+      "LW+EA:centroid_distance": 0.12968133820106742,
+      "LW+EA:pairwise_distance": 0.24398617886496207,
+      "arXiv:n": 1567,
+      "arXiv:entropy": 0.9149669338687901,
+      "arXiv:centroid_distance": 0.1788756714797665,
+      "arXiv:pairwise_distance": 0.3246392333363742,
+      "fixedmix:entropy": 0.9485109524311971,
+      "fixedmix:centroid_distance": 0.1532899329100516,
+      "fixedmix:pairwise_distance": 0.28470711343806177,
+      "fixedmix:pairwise_distance_sd": 0.0046195973817495925,
+      "elbow_k:entropy": 0.9490239795482397,
+      "elbow_k:clusters_ge_5pct": 6
+    },
+    {
+      "year": 2022,
+      "n": 3069,
+      "entropy": 0.9259161168792448,
+      "clusters_ge_5pct": 5,
+      "centroid_distance": 0.1574563225969098,
+      "pairwise_distance": 0.2905166878594473,
+      "pairwise_distance_sd": 0.003681182190950931,
+      "cluster_shares": {
+        "1": 0.1522,
+        "2": 0.2385,
+        "3": 0.2144,
+        "4": 0.3369,
+        "6": 0.058
+      },
+      "group_shares": {
+        "AF": 0.2307,
+        "LW+EA": 0.3428,
+        "arXiv": 0.4265
+      },
+      "AF:n": 708,
+      "AF:entropy": 0.8324523268738825,
+      "AF:centroid_distance": 0.13218083537063777,
+      "AF:pairwise_distance": 0.24778262829076683,
+      "LW+EA:n": 1052,
+      "LW+EA:entropy": 0.6581527345520949,
+      "LW+EA:centroid_distance": 0.1272817145064085,
+      "LW+EA:pairwise_distance": 0.2392063451804191,
+      "arXiv:n": 1309,
+      "arXiv:entropy": 0.935562496903788,
+      "arXiv:centroid_distance": 0.17485532500961823,
+      "arXiv:pairwise_distance": 0.3194623311682403,
+      "fixedmix:entropy": 0.9526339569749961,
+      "fixedmix:centroid_distance": 0.15184844137709444,
+      "fixedmix:pairwise_distance": 0.28224889453132834,
+      "fixedmix:pairwise_distance_sd": 0.00522978733467635,
+      "elbow_k:entropy": 0.9475364859016112,
+      "elbow_k:clusters_ge_5pct": 6
+    },
+    {
+      "year": 2023,
+      "n": 4132,
+      "entropy": 0.8879983428314295,
+      "clusters_ge_5pct": 5,
+      "centroid_distance": 0.15248854310772209,
+      "pairwise_distance": 0.2814839039000837,
+      "pairwise_distance_sd": 0.004981913918201071,
+      "cluster_shares": {
+        "1": 0.0922,
+        "2": 0.198,
+        "3": 0.2292,
+        "4": 0.4109,
+        "6": 0.0697
+      },
+      "group_shares": {
+        "AF": 0.1755,
+        "LW+EA": 0.4511,
+        "arXiv": 0.3734
+      },
+      "AF:n": 725,
+      "AF:entropy": 0.8566226273550126,
+      "AF:centroid_distance": 0.1373239817843253,
+      "AF:pairwise_distance": 0.2555962321440311,
+      "LW+EA:n": 1864,
+      "LW+EA:entropy": 0.6362193150895704,
+      "LW+EA:centroid_distance": 0.12682515979809594,
+      "LW+EA:pairwise_distance": 0.23806852578770102,
+      "arXiv:n": 1543,
+      "arXiv:entropy": 0.9348252951879472,
+      "arXiv:centroid_distance": 0.16975145548087678,
+      "arXiv:pairwise_distance": 0.31020314970031065,
+      "fixedmix:entropy": 0.9380157970904144,
+      "fixedmix:centroid_distance": 0.15079005578468482,
+      "fixedmix:pairwise_distance": 0.28044046591285116,
+      "fixedmix:pairwise_distance_sd": 0.005726839895120102,
+      "elbow_k:entropy": 0.9230544983520009,
+      "elbow_k:clusters_ge_5pct": 6
+    },
+    {
+      "year": 2024,
+      "n": 4347,
+      "entropy": 0.9335764224347775,
+      "clusters_ge_5pct": 5,
+      "centroid_distance": 0.15985586969605076,
+      "pairwise_distance": 0.2941768034503405,
+      "pairwise_distance_sd": 0.004298192224869329,
+      "cluster_shares": {
+        "1": 0.1192,
+        "2": 0.1417,
+        "3": 0.3066,
+        "4": 0.3207,
+        "6": 0.1118
+      },
+      "group_shares": {
+        "AF": 0.0971,
+        "LW+EA": 0.2795,
+        "arXiv": 0.6234
+      },
+      "AF:n": 422,
+      "AF:entropy": 0.8734636976515083,
+      "AF:centroid_distance": 0.13812167452462817,
+      "AF:pairwise_distance": 0.25731491171038134,
+      "LW+EA:n": 1215,
+      "LW+EA:entropy": 0.618663844547406,
+      "LW+EA:centroid_distance": 0.1276556209574681,
+      "LW+EA:pairwise_distance": 0.23957987613754214,
+      "arXiv:n": 2710,
+      "arXiv:entropy": 0.9104894466753394,
+      "arXiv:centroid_distance": 0.16512838010604078,
+      "arXiv:pairwise_distance": 0.30486067224986774,
+      "fixedmix:entropy": 0.9370319509846904,
+      "fixedmix:centroid_distance": 0.1497515550981004,
+      "fixedmix:pairwise_distance": 0.2786698835925114,
+      "fixedmix:pairwise_distance_sd": 0.004504497904162391,
+      "elbow_k:entropy": 0.9644085174763891,
+      "elbow_k:clusters_ge_5pct": 7
+    },
+    {
+      "year": 2025,
+      "n": 7842,
+      "entropy": 0.956167978727899,
+      "clusters_ge_5pct": 5,
+      "centroid_distance": 0.1513500101464158,
+      "pairwise_distance": 0.279091948799,
+      "pairwise_distance_sd": 0.0031341570471824106,
+      "cluster_shares": {
+        "1": 0.1157,
+        "2": 0.1219,
+        "3": 0.2799,
+        "4": 0.2893,
+        "6": 0.1932
+      },
+      "group_shares": {
+        "AF": 0.0689,
+        "LW+EA": 0.2628,
+        "arXiv": 0.6683
+      },
+      "AF:n": 540,
+      "AF:entropy": 0.9276841640948179,
+      "AF:centroid_distance": 0.1353352174269709,
+      "AF:pairwise_distance": 0.25353106823923616,
+      "LW+EA:n": 2061,
+      "LW+EA:entropy": 0.6668971364762885,
+      "LW+EA:centroid_distance": 0.1235457367708586,
+      "LW+EA:pairwise_distance": 0.23364822414272815,
+      "arXiv:n": 5241,
+      "arXiv:entropy": 0.9235987772189473,
+      "arXiv:centroid_distance": 0.15336797732766844,
+      "arXiv:pairwise_distance": 0.2839059279514507,
+      "fixedmix:entropy": 0.9589287162581881,
+      "fixedmix:centroid_distance": 0.14339161439226925,
+      "fixedmix:pairwise_distance": 0.2677471719153234,
+      "fixedmix:pairwise_distance_sd": 0.005785881267216869,
+      "elbow_k:entropy": 0.9557779056463966,
+      "elbow_k:clusters_ge_5pct": 7
+    },
+    {
+      "year": 2026,
+      "n": 11667,
+      "entropy": 0.939816089252637,
+      "clusters_ge_5pct": 5,
+      "centroid_distance": 0.1421284652784765,
+      "pairwise_distance": 0.2645564077684631,
+      "pairwise_distance_sd": 0.0025993974608019502,
+      "cluster_shares": {
+        "1": 0.1241,
+        "2": 0.1074,
+        "3": 0.2052,
+        "4": 0.1988,
+        "6": 0.3645
+      },
+      "group_shares": {
+        "AF": 0.0179,
+        "LW+EA": 0.2193,
+        "arXiv": 0.7628
+      },
+      "AF:n": 209,
+      "AF:entropy": 0.8994003128228352,
+      "AF:centroid_distance": 0.13340897820005493,
+      "AF:pairwise_distance": 0.2512658330774846,
+      "LW+EA:n": 2558,
+      "LW+EA:entropy": 0.7128973293504629,
+      "LW+EA:centroid_distance": 0.12651508527297864,
+      "LW+EA:pairwise_distance": 0.23686424068635778,
+      "arXiv:n": 8900,
+      "arXiv:entropy": 0.8702936071544068,
+      "arXiv:centroid_distance": 0.13947852622947363,
+      "arXiv:pairwise_distance": 0.2600805160336557,
+      "fixedmix:entropy": 0.9532594687611456,
+      "fixedmix:centroid_distance": 0.1392001418484133,
+      "fixedmix:pairwise_distance": 0.26051095587338724,
+      "fixedmix:pairwise_distance_sd": 0.004850094655975936,
+      "elbow_k:entropy": 0.9180486103560467,
+      "elbow_k:clusters_ge_5pct": 7
+    }
+  ]
+}

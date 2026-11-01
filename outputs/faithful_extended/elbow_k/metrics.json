@@ -1,0 +1,759 @@
+{
+  "n_docs": 39979,
+  "n_by_group": {
+    "AF": 4676,
+    "EAF": 2071,
+    "LW": 7388,
+    "arXiv": 25844
+  },
+  "year_range": [
+    1994,
+    2026
+  ],
+  "elbow_inertia": {
+    "1": 5619220.0,
+    "2": 5262011.5,
+    "3": 5089881.0,
+    "4": 4940678.5,
+    "5": 4807764.0,
+    "6": 4717218.0,
+    "7": 4637171.5,
+    "8": 4584697.5,
+    "9": 4539907.5,
+    "10": 4496585.5,
+    "11": 4454976.0,
+    "12": 4419402.5,
+    "13": 4388839.0,
+    "14": 4361022.0,
+    "15": 4335323.0,
+    "16": 4311180.0,
+    "17": 4287907.5,
+    "18": 4264809.5,
+    "19": 4243666.0,
+    "20": 4221453.5
+  },
+  "elbow_knee_max_chord_distance": 7,
+  "k": 7,
+  "cluster_sizes": {
+    "1": 5173,
+    "2": 5300,
+    "3": 6328,
+    "4": 6427,
+    "5": 6902,
+    "6": 5974,
+    "7": 3875
+  },
+  "cluster_labels": {
+    "1": "agent alignment",
+    "2": "alignment foundations",
+    "3": "tool alignment",
+    "4": "AI governance",
+    "5": "value alignment",
+    "6": "LLM agent safety and security (new)",
+    "7": "deep learning and robustness (new)"
+  },
+  "cluster_label_source": {
+    "1": "paper",
+    "2": "paper",
+    "3": "paper",
+    "4": "paper",
+    "5": "paper",
+    "6": "config",
+    "7": "config"
+  },
+  "label_threshold": 0.15,
+  "cluster_label_ambiguous": {
+    "3": "cluster 7 is about as close or closer to paper tool alignment (0.241 vs 0.246), and its top 5 hold more of the paper's tool alignment researchers (D. Hendrycks, J. Steinhardt; this cluster's top 5 hold 0)",
+    "4": "cluster 5 is about as close or closer to paper AI governance (0.364 vs 0.323), and its top 5 hold more of the paper's AI governance researchers (S. Armstrong; this cluster's top 5 hold 0)",
+    "5": "closest to paper AI governance (similarity 0.364 vs 0.362 for paper value alignment)"
+  },
+  "paper_labels_kept": 5,
+  "assignment_hash": "b197ce0597",
+  "kmeans_to_paper_mapping": {
+    "1": 3,
+    "2": 2,
+    "3": 4,
+    "4": 5,
+    "6": 1
+  },
+  "kmeans_to_cluster": {
+    "0": 6,
+    "1": 3,
+    "2": 2,
+    "3": 4,
+    "4": 5,
+    "5": 7,
+    "6": 1
+  },
+  "mapping_similarity": {
+    "1": 0.2458,
+    "2": 0.7379,
+    "3": 0.323,
+    "4": 0.3617,
+    "6": 0.6716
+  },
+  "mapping_similarity_matrix": [
+    [
+      0.006,
+      0.0068,
+      0.0542,
+      0.0407,
+      0.0208
+    ],
+    [
+      0.0503,
+      0.0133,
+      0.2458,
+      0.0875,
+      0.081
+    ],
+    [
+      0.1144,
+      0.7379,
+      0.1073,
+      0.1254,
+      0.2682
+    ],
+    [
+      0.0412,
+      0.037,
+      0.1204,
+      0.323,
+      0.1236
+    ],
+    [
+      0.0676,
+      0.1556,
+      0.1646,
+      0.3639,
+      0.3617
+    ],
+    [
+      0.0489,
+      0.0227,
+      0.2415,
+      0.033,
+      0.0587
+    ],
+    [
+      0.6716,
+      0.0267,
+      0.0661,
+      0.0266,
+      0.086
+    ]
+  ],
+  "gini": {
+    "1": 0.2924,
+    "2": 0.3236,
+    "3": 0.2618,
+    "4": 0.3147,
+    "5": 0.2546,
+    "6": 0.2334,
+    "7": 0.1655
+  },
+  "source_share": {
+    "1": {
+      "AF": 0.0483,
+      "EAF": 0.0008,
+      "LW": 0.0162,
+      "arXiv": 0.9347
+    },
+    "2": {
+      "AF": 0.3036,
+      "EAF": 0.0228,
+      "LW": 0.1626,
+      "arXiv": 0.5109
+    },
+    "3": {
+      "AF": 0.0879,
+      "EAF": 0.0071,
+      "LW": 0.0629,
+      "arXiv": 0.8421
+    },
+    "4": {
+      "AF": 0.1005,
+      "EAF": 0.1813,
+      "LW": 0.3828,
+      "arXiv": 0.3355
+    },
+    "5": {
+      "AF": 0.15,
+      "EAF": 0.0966,
+      "LW": 0.4292,
+      "arXiv": 0.3243
+    },
+    "6": {
+      "AF": 0.0315,
+      "EAF": 0.0099,
+      "LW": 0.0772,
+      "arXiv": 0.8815
+    },
+    "7": {
+      "AF": 0.1012,
+      "EAF": 0.0026,
+      "LW": 0.0415,
+      "arXiv": 0.8547
+    }
+  },
+  "top_authors": {
+    "1": [
+      [
+        "Pieter Abbeel",
+        99
+      ],
+      [
+        "Sergey Levine",
+        86
+      ],
+      [
+        "Anca D. Dragan",
+        65
+      ],
+      [
+        "Rohin Shah",
+        52
+      ],
+      [
+        "Chelsea Finn",
+        42
+      ]
+    ],
+    "2": [
+      [
+        "Stuart Armstrong",
+        233
+      ],
+      [
+        "Abram Demski",
+        111
+      ],
+      [
+        "John Wentworth",
+        109
+      ],
+      [
+        "Scott Garrabrant",
+        105
+      ],
+      [
+        "Diffractor",
+        56
+      ]
+    ],
+    "3": [
+      [
+        "Rohin Shah",
+        64
+      ],
+      [
+        "Neel Nanda",
+        56
+      ],
+      [
+        "Ethan Perez",
+        37
+      ],
+      [
+        "Yang Liu",
+        33
+      ],
+      [
+        "Zvi",
+        33
+      ]
+    ],
+    "4": [
+      [
+        "Zvi",
+        107
+      ],
+      [
+        "Dan H",
+        75
+      ],
+      [
+        "Zach Stein-Perlman",
+        51
+      ],
+      [
+        "Buck",
+        38
+      ],
+      [
+        "Corin Katzke",
+        37
+      ]
+    ],
+    "5": [
+      [
+        "Zvi",
+        118
+      ],
+      [
+        "Stuart Armstrong",
+        116
+      ],
+      [
+        "Steven Byrnes",
+        77
+      ],
+      [
+        "Rohin Shah",
+        63
+      ],
+      [
+        "Joe Carlsmith",
+        45
+      ]
+    ],
+    "6": [
+      [
+        "Yang Liu",
+        28
+      ],
+      [
+        "Zvi",
+        26
+      ],
+      [
+        "Dawn Song",
+        23
+      ],
+      [
+        "Xia Hu",
+        22
+      ],
+      [
+        "Dongrui Liu",
+        21
+      ]
+    ],
+    "7": [
+      [
+        "Neel Nanda",
+        27
+      ],
+      [
+        "Rohin Shah",
+        27
+      ],
+      [
+        "Dan Hendrycks",
+        26
+      ],
+      [
+        "Jacob Steinhardt",
+        19
+      ],
+      [
+        "Bo Li",
+        15
+      ]
+    ]
+  },
+  "n_researchers": 83183,
+  "researchers_over_60": {
+    "Stuart Armstrong": 416,
+    "Zvi": 314,
+    "Rohin Shah": 258,
+    "John Wentworth": 171,
+    "Neel Nanda": 156,
+    "Abram Demski": 145,
+    "Alex Turner": 124,
+    "Steven Byrnes": 116,
+    "Pieter Abbeel": 115,
+    "Scott Garrabrant": 111,
+    "Evan Hubinger": 109,
+    "Paul Christiano": 106,
+    "Sergey Levine": 99,
+    "Dan H": 97,
+    "Yang Liu": 90,
+    "Richard Ngo": 89,
+    "Anca D. Dragan": 88,
+    "Daniel Filan": 86,
+    "ryan greenblatt": 86,
+    "80000 Hours": 83,
+    "Buck": 81,
+    "Chris Leong": 79,
+    "Marius Hobbhahn": 79,
+    "Daniel Kokotajlo": 78,
+    "Bo Li": 76,
+    "Jessica Taylor": 75,
+    "Jacob Steinhardt": 73,
+    "Fabien Roger": 72,
+    "Dawn Song": 71,
+    "Vanessa Kosoy": 71,
+    "Zach Stein-Perlman": 70,
+    "Joe Carlsmith": 68,
+    "Dan Hendrycks": 66,
+    "Ethan Perez": 66,
+    "Katja Grace": 66,
+    "Adam Shimi": 61
+  },
+  "researchers_per_article": {
+    "AF": {
+      "median": 1.0,
+      "max": 19,
+      "share_1_to_4": 0.9709,
+      "n_over_60": 0
+    },
+    "EAF": {
+      "median": 1.0,
+      "max": 6,
+      "share_1_to_4": 0.9623,
+      "n_over_60": 0
+    },
+    "LW": {
+      "median": 1.0,
+      "max": 15,
+      "share_1_to_4": 0.9806,
+      "n_over_60": 0
+    },
+    "arXiv": {
+      "median": 4.0,
+      "max": 3435,
+      "share_1_to_4": 0.5849,
+      "n_over_60": 57
+    }
+  },
+  "stability": {
+    "kmeans_ari": {
+      "metric": "adjusted Rand index (pairwise)",
+      "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51
+      ],
+      "mean": 0.9950114921385474,
+      "min": 0.9912912914902618
+    },
+    "umap_neighbor_overlap": {
+      "metric": "mean shared 15-NN fraction (pairwise)",
+      "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51
+      ],
+      "mean": 0.3313948148148148,
+      "min": 0.32437333333333335,
+      "max": 0.33888666666666667,
+      "n_docs": 10000
+    }
+  },
+  "paper_agreement": {
+    "sizes": {
+      "1": {
+        "paper": 567,
+        "ours": 5173,
+        "diff": 4606
+      },
+      "2": {
+        "paper": 988,
+        "ours": 5300,
+        "diff": 4312
+      },
+      "3": {
+        "paper": 593,
+        "ours": 6328,
+        "diff": 5735
+      },
+      "4": {
+        "paper": 383,
+        "ours": 6427,
+        "diff": 6044
+      },
+      "5": {
+        "paper": 670,
+        "ours": 6902,
+        "diff": 6232
+      }
+    },
+    "size_mean_abs_error": 5385.8,
+    "size_mean_abs_pct_error": 9.448232844657923,
+    "top5_overlap": {
+      "1": [
+        "a dragan",
+        "p abbeel",
+        "s levine"
+      ],
+      "2": [
+        "a demski",
+        "diffractor",
+        "j wentworth",
+        "s armstrong",
+        "s garrabrant"
+      ],
+      "3": [],
+      "4": [],
+      "5": [
+        "r shah",
+        "s armstrong",
+        "s byrnes"
+      ]
+    },
+    "top5_overlap_total": 11,
+    "gini": {
+      "1": 0.2924,
+      "2": 0.3236,
+      "3": 0.2618,
+      "4": 0.3147,
+      "5": 0.2546
+    },
+    "gini_order": [
+      2,
+      4,
+      1,
+      3,
+      5
+    ],
+    "gini_foundations_highest": true,
+    "gini_foundations_then_value": false,
+    "gini_spearman_vs_paper": 0.4,
+    "arxiv_share": {
+      "1": 0.9347,
+      "2": 0.5109,
+      "3": 0.8421,
+      "4": 0.3355,
+      "5": 0.3243
+    },
+    "share_side_matches": {
+      "1": true,
+      "2": false,
+      "3": true,
+      "4": true,
+      "5": true
+    },
+    "share_side_matches_n": 4,
+    "unmatched_paper_clusters": [],
+    "score": 0.435
+  },
+  "params": {
+    "k": 7,
+    "k_rule": "max-chord knee of the extended k=1..20 elbow (faithful.elbow_knee)",
+    "headline_k": 5,
+    "n_neighbors": 250,
+    "seed": 42,
+    "kmeans_n_init": 10,
+    "stability_seeds": [
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51
+    ]
+  },
+  "same_as_headline_k": false,
+  "ari_with_headline_k": 0.5623251175164121,
+  "headline_k_to_elbow_k": {
+    "1": {
+      "1": 5060,
+      "2": 18,
+      "3": 245,
+      "5": 398,
+      "6": 43,
+      "7": 199
+    },
+    "2": {
+      "1": 48,
+      "2": 5113,
+      "3": 214,
+      "4": 19,
+      "5": 2034,
+      "6": 45,
+      "7": 218
+    },
+    "3": {
+      "1": 63,
+      "2": 23,
+      "3": 5306,
+      "4": 6,
+      "5": 430,
+      "6": 14,
+      "7": 3223
+    },
+    "4": {
+      "1": 1,
+      "2": 38,
+      "3": 98,
+      "4": 5896,
+      "5": 3927,
+      "6": 27,
+      "7": 51
+    },
+    "6": {
+      "1": 1,
+      "2": 108,
+      "3": 465,
+      "4": 506,
+      "5": 113,
+      "6": 5845,
+      "7": 184
+    }
+  },
+  "admission_route_share": {
+    "1": {
+      "af_member_new": 0.0209,
+      "classifier_csai": 0.5645,
+      "classifier_forum": 0.017,
+      "stampy_curated": 0.0309,
+      "v1_af": 0.0275,
+      "v1_classifier": 0.3045,
+      "v1_level0": 0.0348
+    },
+    "2": {
+      "af_member_new": 0.1145,
+      "classifier_csai": 0.3017,
+      "classifier_forum": 0.1855,
+      "stampy_curated": 0.0109,
+      "v1_af": 0.1891,
+      "v1_classifier": 0.1904,
+      "v1_level0": 0.0079
+    },
+    "3": {
+      "af_member_new": 0.064,
+      "classifier_csai": 0.7783,
+      "classifier_forum": 0.07,
+      "stampy_curated": 0.0085,
+      "v1_af": 0.0239,
+      "v1_classifier": 0.0463,
+      "v1_level0": 0.009
+    },
+    "4": {
+      "af_member_new": 0.0685,
+      "classifier_csai": 0.2922,
+      "classifier_forum": 0.564,
+      "stampy_curated": 0.0023,
+      "v1_af": 0.0321,
+      "v1_classifier": 0.0339,
+      "v1_level0": 0.007
+    },
+    "5": {
+      "af_member_new": 0.0864,
+      "classifier_csai": 0.2525,
+      "classifier_forum": 0.5258,
+      "stampy_curated": 0.0046,
+      "v1_af": 0.0636,
+      "v1_classifier": 0.0571,
+      "v1_level0": 0.01
+    },
+    "6": {
+      "af_member_new": 0.0236,
+      "classifier_csai": 0.8344,
+      "classifier_forum": 0.087,
+      "stampy_curated": 0.0017,
+      "v1_af": 0.0079,
+      "v1_classifier": 0.0434,
+      "v1_level0": 0.002
+    },
+    "7": {
+      "af_member_new": 0.065,
+      "classifier_csai": 0.6039,
+      "classifier_forum": 0.0441,
+      "stampy_curated": 0.0279,
+      "v1_af": 0.0361,
+      "v1_classifier": 0.1721,
+      "v1_level0": 0.0508
+    }
+  },
+  "corpus_share": {
+    "1": {
+      "scrape_2026": 0.6246,
+      "v1_2022": 0.3754
+    },
+    "2": {
+      "scrape_2026": 0.5745,
+      "v1_2022": 0.4255
+    },
+    "3": {
+      "scrape_2026": 0.9162,
+      "v1_2022": 0.0838
+    },
+    "4": {
+      "scrape_2026": 0.9003,
+      "v1_2022": 0.0997
+    },
+    "5": {
+      "scrape_2026": 0.8064,
+      "v1_2022": 0.1936
+    },
+    "6": {
+      "scrape_2026": 0.9438,
+      "v1_2022": 0.0562
+    },
+    "7": {
+      "scrape_2026": 0.727,
+      "v1_2022": 0.273
+    }
+  },
+  "agreement_with_2022": {
+    "baseline": "outputs/faithful_2022/assignments.parquet",
+    "n_baseline": 3085,
+    "n_shared": 3084,
+    "ari": 0.5936529753986701,
+    "same_paper_label_fraction": 0.5865758754863813,
+    "crosstab_2022_to_extended": {
+      "1": {
+        "1": 384,
+        "2": 33,
+        "3": 3,
+        "5": 71,
+        "6": 6,
+        "7": 6
+      },
+      "2": {
+        "1": 3,
+        "2": 988,
+        "4": 10,
+        "5": 40,
+        "6": 7,
+        "7": 1
+      },
+      "3": {
+        "1": 5,
+        "2": 29,
+        "3": 77,
+        "5": 33,
+        "6": 4,
+        "7": 341
+      },
+      "4": {
+        "1": 3,
+        "2": 25,
+        "3": 6,
+        "4": 222,
+        "5": 306,
+        "6": 41,
+        "7": 9
+      },
+      "5": {
+        "1": 5,
+        "2": 63,
+        "3": 132,
+        "4": 70,
+        "5": 138,
+        "6": 19,
+        "7": 4
+      }
+    }
+  }
+}

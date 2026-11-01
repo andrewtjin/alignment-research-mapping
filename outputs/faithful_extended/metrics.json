@@ -1,0 +1,892 @@
+{
+  "n_docs": 39979,
+  "n_by_group": {
+    "AF": 4676,
+    "EAF": 2071,
+    "LW": 7388,
+    "arXiv": 25844
+  },
+  "year_range": [
+    1994,
+    2026
+  ],
+  "elbow_inertia": {
+    "1": 5619220.0,
+    "2": 5262011.5,
+    "3": 5089881.0,
+    "4": 4940678.5,
+    "5": 4807764.0,
+    "6": 4717218.0,
+    "7": 4637171.5,
+    "8": 4584697.5,
+    "9": 4539907.5,
+    "10": 4496585.5,
+    "11": 4454976.0,
+    "12": 4419402.5,
+    "13": 4388839.0,
+    "14": 4361022.0,
+    "15": 4335323.0,
+    "16": 4311180.0,
+    "17": 4287907.5,
+    "18": 4264809.5,
+    "19": 4243666.0,
+    "20": 4221453.5
+  },
+  "elbow_knee_max_chord_distance": 7,
+  "k": 5,
+  "cluster_sizes": {
+    "1": 5963,
+    "2": 7691,
+    "3": 9065,
+    "4": 10038,
+    "6": 7222
+  },
+  "cluster_labels": {
+    "1": "agent alignment",
+    "2": "alignment foundations",
+    "3": "tool alignment",
+    "4": "AI governance",
+    "6": "LLM agent safety and security (new)"
+  },
+  "cluster_label_source": {
+    "1": "paper",
+    "2": "paper",
+    "3": "paper",
+    "4": "paper",
+    "6": "config"
+  },
+  "label_threshold": 0.15,
+  "cluster_label_ambiguous": {
+    "4": "its top 5 hold 2 of paper value alignment's top 5 and 1 of paper AI governance's"
+  },
+  "paper_labels_kept": 4,
+  "assignment_hash": "b004d862db",
+  "kmeans_to_paper_mapping": {
+    "0": 3,
+    "1": 4,
+    "2": 1,
+    "3": 5,
+    "4": 2
+  },
+  "kmeans_to_cluster": {
+    "0": 3,
+    "1": 4,
+    "2": 1,
+    "3": 6,
+    "4": 2
+  },
+  "mapping_similarity": {
+    "0": 0.4569,
+    "1": 0.5817,
+    "2": 0.6856,
+    "3": 0.0299,
+    "4": 0.8362
+  },
+  "mapping_similarity_matrix": [
+    [
+      0.0905,
+      0.0307,
+      0.4569,
+      0.1294,
+      0.14
+    ],
+    [
+      0.0752,
+      0.09,
+      0.1942,
+      0.5817,
+      0.2877
+    ],
+    [
+      0.6856,
+      0.0348,
+      0.0674,
+      0.0396,
+      0.1246
+    ],
+    [
+      0.0083,
+      0.0083,
+      0.1032,
+      0.041,
+      0.0299
+    ],
+    [
+      0.1403,
+      0.8362,
+      0.1782,
+      0.2082,
+      0.4177
+    ]
+  ],
+  "gini": {
+    "1": 0.29,
+    "2": 0.3318,
+    "3": 0.2742,
+    "4": 0.3592,
+    "6": 0.2473
+  },
+  "source_share": {
+    "1": {
+      "AF": 0.0532,
+      "EAF": 0.0015,
+      "LW": 0.028,
+      "arXiv": 0.9173
+    },
+    "2": {
+      "AF": 0.2717,
+      "EAF": 0.0326,
+      "LW": 0.2359,
+      "arXiv": 0.4598
+    },
+    "3": {
+      "AF": 0.0988,
+      "EAF": 0.0089,
+      "LW": 0.0672,
+      "arXiv": 0.825
+    },
+    "4": {
+      "AF": 0.1129,
+      "EAF": 0.163,
+      "LW": 0.419,
+      "arXiv": 0.3051
+    },
+    "6": {
+      "AF": 0.0332,
+      "EAF": 0.013,
+      "LW": 0.082,
+      "arXiv": 0.8718
+    }
+  },
+  "top_authors": {
+    "1": [
+      [
+        "Pieter Abbeel",
+        102
+      ],
+      [
+        "Sergey Levine",
+        86
+      ],
+      [
+        "Anca D. Dragan",
+        68
+      ],
+      [
+        "Rohin Shah",
+        64
+      ],
+      [
+        "Chelsea Finn",
+        43
+      ]
+    ],
+    "2": [
+      [
+        "Stuart Armstrong",
+        299
+      ],
+      [
+        "John Wentworth",
+        128
+      ],
+      [
+        "Abram Demski",
+        127
+      ],
+      [
+        "Scott Garrabrant",
+        107
+      ],
+      [
+        "Jessica Taylor",
+        58
+      ]
+    ],
+    "3": [
+      [
+        "Rohin Shah",
+        97
+      ],
+      [
+        "Neel Nanda",
+        79
+      ],
+      [
+        "Zvi",
+        48
+      ],
+      [
+        "Evan Hubinger",
+        43
+      ],
+      [
+        "Dan Hendrycks",
+        41
+      ]
+    ],
+    "4": [
+      [
+        "Zvi",
+        174
+      ],
+      [
+        "Dan H",
+        82
+      ],
+      [
+        "Stuart Armstrong",
+        71
+      ],
+      [
+        "80000 Hours",
+        65
+      ],
+      [
+        "Rohin Shah",
+        61
+      ]
+    ],
+    "6": [
+      [
+        "Yang Liu",
+        35
+      ],
+      [
+        "Zvi",
+        33
+      ],
+      [
+        "Dawn Song",
+        28
+      ],
+      [
+        "Bo Li",
+        26
+      ],
+      [
+        "Xia Hu",
+        25
+      ]
+    ]
+  },
+  "n_researchers": 83183,
+  "researchers_over_60": {
+    "Stuart Armstrong": 416,
+    "Zvi": 314,
+    "Rohin Shah": 258,
+    "John Wentworth": 171,
+    "Neel Nanda": 156,
+    "Abram Demski": 145,
+    "Alex Turner": 124,
+    "Steven Byrnes": 116,
+    "Pieter Abbeel": 115,
+    "Scott Garrabrant": 111,
+    "Evan Hubinger": 109,
+    "Paul Christiano": 106,
+    "Sergey Levine": 99,
+    "Dan H": 97,
+    "Yang Liu": 90,
+    "Richard Ngo": 89,
+    "Anca D. Dragan": 88,
+    "Daniel Filan": 86,
+    "ryan greenblatt": 86,
+    "80000 Hours": 83,
+    "Buck": 81,
+    "Chris Leong": 79,
+    "Marius Hobbhahn": 79,
+    "Daniel Kokotajlo": 78,
+    "Bo Li": 76,
+    "Jessica Taylor": 75,
+    "Jacob Steinhardt": 73,
+    "Fabien Roger": 72,
+    "Dawn Song": 71,
+    "Vanessa Kosoy": 71,
+    "Zach Stein-Perlman": 70,
+    "Joe Carlsmith": 68,
+    "Dan Hendrycks": 66,
+    "Ethan Perez": 66,
+    "Katja Grace": 66,
+    "Adam Shimi": 61
+  },
+  "researchers_per_article": {
+    "AF": {
+      "median": 1.0,
+      "max": 19,
+      "share_1_to_4": 0.9709,
+      "n_over_60": 0
+    },
+    "EAF": {
+      "median": 1.0,
+      "max": 6,
+      "share_1_to_4": 0.9623,
+      "n_over_60": 0
+    },
+    "LW": {
+      "median": 1.0,
+      "max": 15,
+      "share_1_to_4": 0.9806,
+      "n_over_60": 0
+    },
+    "arXiv": {
+      "median": 4.0,
+      "max": 3435,
+      "share_1_to_4": 0.5849,
+      "n_over_60": 57
+    }
+  },
+  "stability": {
+    "kmeans_ari": {
+      "metric": "adjusted Rand index (pairwise)",
+      "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51
+      ],
+      "mean": 0.9974662818610608,
+      "min": 0.994537105823659
+    },
+    "umap_neighbor_overlap": {
+      "metric": "mean shared 15-NN fraction (pairwise)",
+      "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51
+      ],
+      "mean": 0.3313948148148148,
+      "min": 0.32437333333333335,
+      "max": 0.33888666666666667,
+      "n_docs": 10000
+    }
+  },
+  "paper_agreement": {
+    "sizes": {
+      "1": {
+        "paper": 567,
+        "ours": 5963,
+        "diff": 5396
+      },
+      "2": {
+        "paper": 988,
+        "ours": 7691,
+        "diff": 6703
+      },
+      "3": {
+        "paper": 593,
+        "ours": 9065,
+        "diff": 8472
+      },
+      "4": {
+        "paper": 383,
+        "ours": 10038,
+        "diff": 9655
+      },
+      "5": {
+        "paper": 670,
+        "ours": 0,
+        "diff": -670
+      }
+    },
+    "size_mean_abs_error": 6179.2,
+    "size_mean_abs_pct_error": 11.359344599817335,
+    "top5_overlap": {
+      "1": [
+        "a dragan",
+        "p abbeel",
+        "s levine"
+      ],
+      "2": [
+        "a demski",
+        "j wentworth",
+        "s armstrong",
+        "s garrabrant"
+      ],
+      "3": [
+        "d hendrycks",
+        "e hubinger"
+      ],
+      "4": [
+        "s armstrong"
+      ],
+      "5": []
+    },
+    "top5_overlap_total": 10,
+    "gini": {
+      "1": 0.29,
+      "2": 0.3318,
+      "3": 0.2742,
+      "4": 0.3592,
+      "5": NaN
+    },
+    "gini_order": [
+      4,
+      2,
+      1,
+      3
+    ],
+    "gini_foundations_highest": false,
+    "gini_foundations_then_value": false,
+    "gini_spearman_vs_paper": 0.8,
+    "arxiv_share": {
+      "1": 0.9173,
+      "2": 0.4598,
+      "3": 0.825,
+      "4": 0.3051
+    },
+    "share_side_matches": {
+      "1": true,
+      "2": true,
+      "3": true,
+      "4": true
+    },
+    "share_side_matches_n": 4,
+    "unmatched_paper_clusters": [
+      5
+    ],
+    "score": 0.3
+  },
+  "params": {
+    "k": 5,
+    "n_neighbors": 250,
+    "seed": 42,
+    "kmeans_n_init": 10,
+    "stability_seeds": [
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51
+    ],
+    "umap_stability_max_docs": 10000,
+    "figure_year_axis": [
+      2008,
+      2026
+    ]
+  },
+  "input": "data/interim/analysis_extended.parquet",
+  "cutoff": "2026-10-31",
+  "dropped_after_cutoff": 0,
+  "dropped_no_date": 0,
+  "dropped_duplicate_doc_id": 0,
+  "n_by_admission_route": {
+    "classifier_csai": 20390,
+    "classifier_forum": 9459,
+    "v1_classifier": 4415,
+    "af_member_new": 2549,
+    "v1_af": 2127,
+    "v1_level0": 602,
+    "stampy_curated": 437
+  },
+  "n_by_corpus": {
+    "scrape_2026": 31881,
+    "v1_2022": 8098
+  },
+  "n_by_source": {
+    "arxiv": 25844,
+    "lesswrong": 7540,
+    "alignmentforum": 4524,
+    "eaforum": 2071
+  },
+  "embedding_precision": {
+    "fp32": 8641,
+    "fp16": 31338
+  },
+  "admission_route_share": {
+    "1": {
+      "af_member_new": 0.023,
+      "classifier_csai": 0.5757,
+      "classifier_forum": 0.0295,
+      "stampy_curated": 0.0288,
+      "v1_af": 0.0302,
+      "v1_classifier": 0.2804,
+      "v1_level0": 0.0324
+    },
+    "2": {
+      "af_member_new": 0.1152,
+      "classifier_csai": 0.2901,
+      "classifier_forum": 0.2685,
+      "stampy_curated": 0.0085,
+      "v1_af": 0.1565,
+      "v1_classifier": 0.1519,
+      "v1_level0": 0.0094
+    },
+    "3": {
+      "af_member_new": 0.0678,
+      "classifier_csai": 0.6898,
+      "classifier_forum": 0.0761,
+      "stampy_curated": 0.0165,
+      "v1_af": 0.031,
+      "v1_classifier": 0.0927,
+      "v1_level0": 0.026
+    },
+    "4": {
+      "af_member_new": 0.0722,
+      "classifier_csai": 0.2538,
+      "classifier_forum": 0.582,
+      "stampy_curated": 0.0035,
+      "v1_af": 0.0406,
+      "v1_classifier": 0.0397,
+      "v1_level0": 0.0081
+    },
+    "6": {
+      "af_member_new": 0.0258,
+      "classifier_csai": 0.8204,
+      "classifier_forum": 0.095,
+      "stampy_curated": 0.0021,
+      "v1_af": 0.0075,
+      "v1_classifier": 0.0465,
+      "v1_level0": 0.0028
+    }
+  },
+  "corpus_share": {
+    "1": {
+      "scrape_2026": 0.6468,
+      "v1_2022": 0.3532
+    },
+    "2": {
+      "scrape_2026": 0.6318,
+      "v1_2022": 0.3682
+    },
+    "3": {
+      "scrape_2026": 0.8411,
+      "v1_2022": 0.1589
+    },
+    "4": {
+      "scrape_2026": 0.8718,
+      "v1_2022": 0.1282
+    },
+    "6": {
+      "scrape_2026": 0.94,
+      "v1_2022": 0.06
+    }
+  },
+  "agreement_with_2022": {
+    "baseline": "outputs/faithful_2022/assignments.parquet",
+    "n_baseline": 3085,
+    "n_shared": 3084,
+    "ari": 0.5414180734527698,
+    "same_paper_label_fraction": 0.7298962386511024,
+    "crosstab_2022_to_extended": {
+      "1": {
+        "1": 412,
+        "2": 74,
+        "3": 8,
+        "4": 4,
+        "6": 5
+      },
+      "2": {
+        "1": 3,
+        "2": 1029,
+        "4": 10,
+        "6": 7
+      },
+      "3": {
+        "1": 15,
+        "2": 69,
+        "3": 389,
+        "4": 5,
+        "6": 11
+      },
+      "4": {
+        "1": 15,
+        "2": 109,
+        "3": 14,
+        "4": 421,
+        "6": 53
+      },
+      "5": {
+        "1": 12,
+        "2": 116,
+        "3": 135,
+        "4": 148,
+        "6": 20
+      }
+    }
+  },
+  "spread_summary": {
+    "entropy": {
+      "all": {
+        "before": 0.8585,
+        "after": 0.9294,
+        "change": 0.0709
+      },
+      "2022_vs_2026": {
+        "before": 0.9259,
+        "after": 0.9398,
+        "change": 0.0139
+      },
+      "fixed_source_mix": {
+        "before": 0.9058,
+        "after": 0.9468,
+        "change": 0.041
+      },
+      "AF": {
+        "before": 0.6575,
+        "after": 0.8893,
+        "change": 0.2318
+      },
+      "LW+EA": {
+        "before": 0.564,
+        "after": 0.6587,
+        "change": 0.0946
+      },
+      "arXiv": {
+        "before": 0.8701,
+        "after": 0.9098,
+        "change": 0.0397
+      }
+    },
+    "centroid_distance": {
+      "all": {
+        "before": 0.1594,
+        "after": 0.1515,
+        "change": -0.0079
+      },
+      "2022_vs_2026": {
+        "before": 0.1575,
+        "after": 0.1421,
+        "change": -0.0153
+      },
+      "fixed_source_mix": {
+        "before": 0.1496,
+        "after": 0.1458,
+        "change": -0.0038
+      },
+      "AF": {
+        "before": 0.1281,
+        "after": 0.136,
+        "change": 0.0079
+      },
+      "LW+EA": {
+        "before": 0.1233,
+        "after": 0.1261,
+        "change": 0.0029
+      },
+      "arXiv": {
+        "before": 0.1692,
+        "after": 0.1569,
+        "change": -0.0123
+      }
+    },
+    "pairwise_distance": {
+      "all": {
+        "before": 0.2936,
+        "after": 0.2798,
+        "change": -0.0137
+      },
+      "2022_vs_2026": {
+        "before": 0.2905,
+        "after": 0.2646,
+        "change": -0.026
+      },
+      "fixed_source_mix": {
+        "before": 0.2783,
+        "after": 0.2718,
+        "change": -0.0065
+      },
+      "AF": {
+        "before": 0.2408,
+        "after": 0.2544,
+        "change": 0.0136
+      },
+      "LW+EA": {
+        "before": 0.2334,
+        "after": 0.237,
+        "change": 0.0036
+      },
+      "arXiv": {
+        "before": 0.3102,
+        "after": 0.2898,
+        "change": -0.0205
+      }
+    },
+    "clusters_ge_5pct": {
+      "all": {
+        "before": 4.625,
+        "after": 5.0,
+        "change": 0.375
+      },
+      "2022_vs_2026": {
+        "before": 5.0,
+        "after": 5.0,
+        "change": 0.0
+      }
+    },
+    "elbow_k:entropy": {
+      "all": {
+        "before": 0.8645,
+        "after": 0.9403,
+        "change": 0.0758
+      },
+      "2022_vs_2026": {
+        "before": 0.9475,
+        "after": 0.918,
+        "change": -0.0295
+      }
+    },
+    "elbow_k:clusters_ge_5pct": {
+      "all": {
+        "before": 5.25,
+        "after": 6.75,
+        "change": 1.5
+      },
+      "2022_vs_2026": {
+        "before": 6.0,
+        "after": 7.0,
+        "change": 1.0
+      }
+    }
+  },
+  "spread_elbow_knees": {
+    "all": 7,
+    "<=2022": 5,
+    ">=2023": 6,
+    ">=2023 subsample": 6
+  },
+  "elbow_k_variant": {
+    "dir": "outputs/faithful_extended/elbow_k",
+    "k": 7,
+    "cluster_sizes": {
+      "1": 5173,
+      "2": 5300,
+      "3": 6328,
+      "4": 6427,
+      "5": 6902,
+      "6": 5974,
+      "7": 3875
+    },
+    "cluster_labels": {
+      "1": "agent alignment",
+      "2": "alignment foundations",
+      "3": "tool alignment",
+      "4": "AI governance",
+      "5": "value alignment",
+      "6": "LLM agent safety and security (new)",
+      "7": "deep learning and robustness (new)"
+    },
+    "gini": {
+      "1": 0.2924,
+      "2": 0.3236,
+      "3": 0.2618,
+      "4": 0.3147,
+      "5": 0.2546,
+      "6": 0.2334,
+      "7": 0.1655
+    },
+    "ari_with_headline_k": 0.5623251175164121
+  },
+  "fig4": {
+    "fig4d": {
+      "reference_sets": {
+        "cs.AI": {
+          "n": 210086,
+          "median": 0.1213,
+          "frac_admitted": 0.1058
+        },
+        "AF": {
+          "n": 4676,
+          "median": 0.831,
+          "frac_admitted": 0.5789
+        },
+        "level-0": {
+          "n": 602,
+          "median": 0.5751,
+          "frac_admitted": 0.3322
+        },
+        "quantum": {
+          "n": 1000,
+          "median": 0.029,
+          "frac_admitted": 0.016
+        }
+      },
+      "csai_frac_admitted_by_period": {
+        "<=2021": 0.0704,
+        ">=2022": 0.1147
+      },
+      "scores_dir": "data/interim/scores"
+    },
+    "fig4e": {
+      "arxiv_per_year": {
+        "2010": 65,
+        "2011": 113,
+        "2012": 113,
+        "2013": 353,
+        "2014": 137,
+        "2015": 138,
+        "2016": 266,
+        "2017": 384,
+        "2018": 740,
+        "2019": 874,
+        "2020": 1193,
+        "2021": 1567,
+        "2022": 1309,
+        "2023": 1543,
+        "2024": 2710,
+        "2025": 5241,
+        "2026": 8900
+      },
+      "arxiv_without_classifier_routes_per_year": {
+        "2010": 1,
+        "2011": 3,
+        "2012": 5,
+        "2013": 10,
+        "2014": 10,
+        "2015": 17,
+        "2016": 40,
+        "2017": 42,
+        "2018": 214,
+        "2019": 184,
+        "2020": 159,
+        "2021": 148,
+        "2022": 163,
+        "2023": 25
+      },
+      "af_per_year": {
+        "2010": 1,
+        "2011": 1,
+        "2013": 1,
+        "2014": 21,
+        "2015": 160,
+        "2016": 124,
+        "2017": 164,
+        "2018": 258,
+        "2019": 379,
+        "2020": 439,
+        "2021": 523,
+        "2022": 708,
+        "2023": 725,
+        "2024": 422,
+        "2025": 540,
+        "2026": 209
+      },
+      "classifier_routes": [
+        "v1_classifier",
+        "classifier_csai"
+      ]
+    },
+    "fig4f": {
+      "n_shared": 3084,
+      "ari": 0.5414180734527698,
+      "same_paper_label_fraction": 0.7298962386511024
+    }
+  }
+}

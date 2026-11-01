@@ -1,0 +1,448 @@
+{
+  "best": "main",
+  "rows": [
+    {
+      "set": "main",
+      "n_docs": 3085,
+      "sizes_1to5": "504/1049/489/612/431",
+      "size_MAE": 139.2,
+      "size_MAPE": 0.261,
+      "top5_overlap_by_cluster": "4/5/4/1/3",
+      "top5_overlap_of_25": 17,
+      "gini_1to5": "0.31/0.62/0.25/0.36/0.47",
+      "gini_order": "2>5>4>1>3",
+      "gini_2_then_5": true,
+      "gini_rho": 1.0,
+      "arxiv_share_1to5": "0.55/0.12/0.55/0.41/0.08",
+      "share_sides_of_5": 5,
+      "score": 0.8549
+    },
+    {
+      "set": "af_le_2022_03_21",
+      "n_docs": 2959,
+      "sizes_1to5": "483/507/597/684/688",
+      "size_MAE": 177.6,
+      "size_MAPE": 0.291,
+      "top5_overlap_by_cluster": "4/5/4/2/1",
+      "top5_overlap_of_25": 16,
+      "gini_1to5": "0.31/0.61/0.29/0.38/0.54",
+      "gini_order": "2>5>4>1>3",
+      "gini_2_then_5": true,
+      "gini_rho": 1.0,
+      "arxiv_share_1to5": "0.59/0.14/0.47/0.36/0.12",
+      "share_sides_of_5": 4,
+      "score": 0.7873
+    },
+    {
+      "set": "no_newsletter",
+      "n_docs": 2912,
+      "sizes_1to5": "428/526/586/669/703",
+      "size_MAE": 185.4,
+      "size_MAPE": 0.304,
+      "top5_overlap_by_cluster": "4/5/4/2/1",
+      "top5_overlap_of_25": 16,
+      "gini_1to5": "0.28/0.61/0.27/0.36/0.54",
+      "gini_order": "2>5>4>1>3",
+      "gini_2_then_5": true,
+      "gini_rho": 1.0,
+      "arxiv_share_1to5": "0.65/0.14/0.49/0.36/0.11",
+      "share_sides_of_5": 4,
+      "score": 0.784
+    },
+    {
+      "set": "v0_af2022_level0",
+      "n_docs": 2603,
+      "sizes_1to5": "416/446/514/587/640",
+      "size_MAE": 201.2,
+      "size_MAPE": 0.305,
+      "top5_overlap_by_cluster": "4/5/4/2/1",
+      "top5_overlap_of_25": 16,
+      "gini_1to5": "0.31/0.61/0.29/0.46/0.64",
+      "gini_order": "5>2>4>1>3",
+      "gini_2_then_5": false,
+      "gini_rho": 0.9,
+      "arxiv_share_1to5": "0.48/0.05/0.46/0.19/0.05",
+      "share_sides_of_5": 3,
+      "score": 0.4837
+    }
+  ],
+  "detail": {
+    "main": {
+      "sizes": {
+        "1": {
+          "paper": 567,
+          "ours": 504,
+          "diff": -63
+        },
+        "2": {
+          "paper": 988,
+          "ours": 1049,
+          "diff": 61
+        },
+        "3": {
+          "paper": 593,
+          "ours": 489,
+          "diff": -104
+        },
+        "4": {
+          "paper": 383,
+          "ours": 612,
+          "diff": 229
+        },
+        "5": {
+          "paper": 670,
+          "ours": 431,
+          "diff": -239
+        }
+      },
+      "size_mean_abs_error": 139.2,
+      "size_mean_abs_pct_error": 0.26057181470160945,
+      "top5_overlap": {
+        "1": [
+          "a dragan",
+          "p abbeel",
+          "s armstrong",
+          "s levine"
+        ],
+        "2": [
+          "a demski",
+          "diffractor",
+          "j wentworth",
+          "s armstrong",
+          "s garrabrant"
+        ],
+        "3": [
+          "d hendrycks",
+          "e hubinger",
+          "j steinhardt",
+          "p christiano"
+        ],
+        "4": [
+          "s armstrong"
+        ],
+        "5": [
+          "p christiano",
+          "r shah",
+          "s armstrong"
+        ]
+      },
+      "top5_overlap_total": 17,
+      "gini": {
+        "1": 0.3107,
+        "2": 0.6206,
+        "3": 0.2502,
+        "4": 0.3564,
+        "5": 0.4709
+      },
+      "gini_order": [
+        2,
+        5,
+        4,
+        1,
+        3
+      ],
+      "gini_foundations_highest": true,
+      "gini_foundations_then_value": true,
+      "gini_spearman_vs_paper": 1.0,
+      "arxiv_share": {
+        "1": 0.5536,
+        "2": 0.1211,
+        "3": 0.546,
+        "4": 0.4085,
+        "5": 0.0812
+      },
+      "share_side_matches": {
+        "1": true,
+        "2": true,
+        "3": true,
+        "4": true,
+        "5": true
+      },
+      "share_side_matches_n": 5,
+      "unmatched_paper_clusters": [],
+      "score": 0.8549
+    },
+    "af_le_2022_03_21": {
+      "sizes": {
+        "1": {
+          "paper": 567,
+          "ours": 483,
+          "diff": -84
+        },
+        "2": {
+          "paper": 988,
+          "ours": 507,
+          "diff": -481
+        },
+        "3": {
+          "paper": 593,
+          "ours": 597,
+          "diff": 4
+        },
+        "4": {
+          "paper": 383,
+          "ours": 684,
+          "diff": 301
+        },
+        "5": {
+          "paper": 670,
+          "ours": 688,
+          "diff": 18
+        }
+      },
+      "size_mean_abs_error": 177.6,
+      "size_mean_abs_pct_error": 0.29090041418123047,
+      "top5_overlap": {
+        "1": [
+          "a dragan",
+          "p abbeel",
+          "s armstrong",
+          "s levine"
+        ],
+        "2": [
+          "a demski",
+          "diffractor",
+          "j wentworth",
+          "s armstrong",
+          "s garrabrant"
+        ],
+        "3": [
+          "d hendrycks",
+          "e hubinger",
+          "j steinhardt",
+          "p christiano"
+        ],
+        "4": [
+          "g worley",
+          "s armstrong"
+        ],
+        "5": [
+          "s armstrong"
+        ]
+      },
+      "top5_overlap_total": 16,
+      "gini": {
+        "1": 0.3051,
+        "2": 0.6071,
+        "3": 0.2864,
+        "4": 0.3813,
+        "5": 0.5385
+      },
+      "gini_order": [
+        2,
+        5,
+        4,
+        1,
+        3
+      ],
+      "gini_foundations_highest": true,
+      "gini_foundations_then_value": true,
+      "gini_spearman_vs_paper": 1.0,
+      "arxiv_share": {
+        "1": 0.588,
+        "2": 0.14,
+        "3": 0.4673,
+        "4": 0.3567,
+        "5": 0.1163
+      },
+      "share_side_matches": {
+        "1": true,
+        "2": true,
+        "3": false,
+        "4": true,
+        "5": true
+      },
+      "share_side_matches_n": 4,
+      "unmatched_paper_clusters": [],
+      "score": 0.7873
+    },
+    "no_newsletter": {
+      "sizes": {
+        "1": {
+          "paper": 567,
+          "ours": 428,
+          "diff": -139
+        },
+        "2": {
+          "paper": 988,
+          "ours": 526,
+          "diff": -462
+        },
+        "3": {
+          "paper": 593,
+          "ours": 586,
+          "diff": -7
+        },
+        "4": {
+          "paper": 383,
+          "ours": 669,
+          "diff": 286
+        },
+        "5": {
+          "paper": 670,
+          "ours": 703,
+          "diff": 33
+        }
+      },
+      "size_mean_abs_error": 185.4,
+      "size_mean_abs_pct_error": 0.304111131221223,
+      "top5_overlap": {
+        "1": [
+          "a dragan",
+          "p abbeel",
+          "s armstrong",
+          "s levine"
+        ],
+        "2": [
+          "a demski",
+          "diffractor",
+          "j wentworth",
+          "s armstrong",
+          "s garrabrant"
+        ],
+        "3": [
+          "d hendrycks",
+          "e hubinger",
+          "j steinhardt",
+          "p christiano"
+        ],
+        "4": [
+          "g worley",
+          "s armstrong"
+        ],
+        "5": [
+          "s armstrong"
+        ]
+      },
+      "top5_overlap_total": 16,
+      "gini": {
+        "1": 0.2819,
+        "2": 0.6082,
+        "3": 0.2686,
+        "4": 0.365,
+        "5": 0.538
+      },
+      "gini_order": [
+        2,
+        5,
+        4,
+        1,
+        3
+      ],
+      "gini_foundations_highest": true,
+      "gini_foundations_then_value": true,
+      "gini_spearman_vs_paper": 1.0,
+      "arxiv_share": {
+        "1": 0.6495,
+        "2": 0.1388,
+        "3": 0.4898,
+        "4": 0.3647,
+        "5": 0.1081
+      },
+      "share_side_matches": {
+        "1": true,
+        "2": true,
+        "3": false,
+        "4": true,
+        "5": true
+      },
+      "share_side_matches_n": 4,
+      "unmatched_paper_clusters": [],
+      "score": 0.784
+    },
+    "v0_af2022_level0": {
+      "sizes": {
+        "1": {
+          "paper": 567,
+          "ours": 416,
+          "diff": -151
+        },
+        "2": {
+          "paper": 988,
+          "ours": 446,
+          "diff": -542
+        },
+        "3": {
+          "paper": 593,
+          "ours": 514,
+          "diff": -79
+        },
+        "4": {
+          "paper": 383,
+          "ours": 587,
+          "diff": 204
+        },
+        "5": {
+          "paper": 670,
+          "ours": 640,
+          "diff": -30
+        }
+      },
+      "size_mean_abs_error": 201.2,
+      "size_mean_abs_pct_error": 0.3051062069353927,
+      "top5_overlap": {
+        "1": [
+          "a dragan",
+          "p abbeel",
+          "s armstrong",
+          "s levine"
+        ],
+        "2": [
+          "a demski",
+          "diffractor",
+          "j wentworth",
+          "s armstrong",
+          "s garrabrant"
+        ],
+        "3": [
+          "d hendrycks",
+          "e hubinger",
+          "j steinhardt",
+          "p christiano"
+        ],
+        "4": [
+          "g worley",
+          "s armstrong"
+        ],
+        "5": [
+          "s armstrong"
+        ]
+      },
+      "top5_overlap_total": 16,
+      "gini": {
+        "1": 0.3143,
+        "2": 0.6113,
+        "3": 0.2862,
+        "4": 0.4578,
+        "5": 0.6366
+      },
+      "gini_order": [
+        5,
+        2,
+        4,
+        1,
+        3
+      ],
+      "gini_foundations_highest": false,
+      "gini_foundations_then_value": false,
+      "gini_spearman_vs_paper": 0.9,
+      "arxiv_share": {
+        "1": 0.4808,
+        "2": 0.0538,
+        "3": 0.463,
+        "4": 0.1874,
+        "5": 0.0469
+      },
+      "share_side_matches": {
+        "1": false,
+        "2": true,
+        "3": false,
+        "4": true,
+        "5": true
+      },
+      "share_side_matches_n": 3,
+      "unmatched_paper_clusters": [],
+      "score": 0.4837
+    }
+  }
+}

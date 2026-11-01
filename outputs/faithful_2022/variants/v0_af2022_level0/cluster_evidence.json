@@ -1,0 +1,1636 @@
+{
+  "run": "faithful_2022_v0_af2022_level0",
+  "k": 5,
+  "n_docs": 2603,
+  "assignment_hash": "45936844ee",
+  "label_threshold": 0.15,
+  "rule": "a cluster keeps the paper label of its one-to-one top-author match when the matched similarity is >= label_threshold; otherwise it is named in config/cluster_names.json under runs.faithful_2022_v0_af2022_level0.k5 = {\"assignment\": \"45936844ee\", \"names\": {\"<cluster>\": \"<name>\"}}",
+  "paper_labels_kept": 5,
+  "clusters": [
+    {
+      "cluster": 1,
+      "label": "agent alignment",
+      "label_source": "paper",
+      "kmeans_id": 3,
+      "n": 416,
+      "share_of_docs": 0.1598,
+      "paper_similarity": {
+        "agent alignment": 0.7499,
+        "alignment foundations": 0.0502,
+        "tool alignment": 0.1131,
+        "AI governance": 0.0541,
+        "value alignment": 0.1802
+      },
+      "matched_paper_cluster": {
+        "cluster": 1,
+        "label": "agent alignment",
+        "similarity": 0.7499,
+        "similarity_chance": 0.1598
+      },
+      "keeps_paper_label": true,
+      "top_authors": [
+        [
+          "R. Shah",
+          53
+        ],
+        [
+          "S. Levine",
+          29
+        ],
+        [
+          "S. Armstrong",
+          29
+        ],
+        [
+          "A. Dragan",
+          19
+        ],
+        [
+          "P. Abbeel",
+          14
+        ],
+        [
+          "S. Byrnes",
+          13
+        ],
+        [
+          "C. Finn",
+          9
+        ],
+        [
+          "P. Christiano",
+          9
+        ],
+        [
+          "J. Leike",
+          8
+        ],
+        [
+          "A. Turner",
+          7
+        ]
+      ],
+      "top_words": [
+        [
+          "reinforcement learning",
+          374
+        ],
+        [
+          "task",
+          295
+        ],
+        [
+          "reward",
+          282
+        ],
+        [
+          "learning",
+          277
+        ],
+        [
+          "environment",
+          267
+        ],
+        [
+          "agents",
+          250
+        ],
+        [
+          "learn",
+          245
+        ],
+        [
+          "system",
+          241
+        ],
+        [
+          "reward function",
+          202
+        ],
+        [
+          "policy",
+          191
+        ],
+        [
+          "state",
+          186
+        ],
+        [
+          "method",
+          184
+        ],
+        [
+          "algorithm",
+          182
+        ],
+        [
+          "action",
+          181
+        ],
+        [
+          "approach",
+          177
+        ],
+        [
+          "goal",
+          162
+        ],
+        [
+          "behavior",
+          159
+        ],
+        [
+          "use",
+          158
+        ],
+        [
+          "based",
+          157
+        ],
+        [
+          "robot",
+          154
+        ],
+        [
+          "using",
+          154
+        ],
+        [
+          "paper",
+          152
+        ],
+        [
+          "training",
+          151
+        ],
+        [
+          "humans",
+          136
+        ],
+        [
+          "work",
+          131
+        ],
+        [
+          "demonstration",
+          125
+        ],
+        [
+          "show",
+          122
+        ],
+        [
+          "performance",
+          116
+        ],
+        [
+          "way",
+          116
+        ],
+        [
+          "preference",
+          108
+        ]
+      ],
+      "titles_nearest_centroid": [
+        {
+          "doc_id": "arxiv:1806.06877",
+          "title": "A Survey of Inverse Reinforcement Learning: Challenges, Methods and Progress",
+          "year": 2018,
+          "source": "arXiv"
+        },
+        {
+          "doc_id": "af:Kx7nv8dHtFig9ud7C",
+          "title": "[AN #119]: AI safety when agents are shaped by environments, not rewards",
+          "year": 2020,
+          "source": "AF"
+        },
+        {
+          "doc_id": "arxiv:1912.06680",
+          "title": "Dota 2 with Large Scale Deep Reinforcement Learning",
+          "year": 2019,
+          "source": "arXiv"
+        },
+        {
+          "doc_id": "af:a7YgzDYx4FhdB3TmR",
+          "title": "[AN #155]: A Minecraft benchmark for algorithms that learn without reward functions",
+          "year": 2021,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:DreKBuMvK7fdESmSJ",
+          "title": "How DeepMind’s Generally Capable Agents Were Trained",
+          "year": 2021,
+          "source": "AF"
+        },
+        {
+          "doc_id": "arxiv:1606.01540",
+          "title": "OpenAI Gym",
+          "year": 2016,
+          "source": "arXiv"
+        },
+        {
+          "doc_id": "af:kahBLu32sZAuAZbER",
+          "title": "IRL in General Environments",
+          "year": 2019,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:pqkdsqd6s6w2HtT9g",
+          "title": "Intermittent Distillations #1",
+          "year": 2021,
+          "source": "AF"
+        },
+        {
+          "doc_id": "arxiv:2106.05091",
+          "title": "PEBBLE: Feedback-Efficient Interactive Reinforcement Learning via Relabeling Experience and Unsupervised Pre-training",
+          "year": 2021,
+          "source": "arXiv"
+        },
+        {
+          "doc_id": "arxiv:2107.06857",
+          "title": "Scalable Evaluation of Multi-Agent Reinforcement Learning with Melting Pot",
+          "year": 2021,
+          "source": "arXiv"
+        },
+        {
+          "doc_id": "af:BJAcnMBHGua3tFKu5",
+          "title": "AXRP Episode 2 - Learning Human Biases with Rohin Shah",
+          "year": 2020,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:dEqjwwvYtg9NEmZoq",
+          "title": "[AN #106]: Evaluating generalization ability of learned reward models",
+          "year": 2020,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:xxnPxELC4jLKaFKqG",
+          "title": "Learning biases and rewards simultaneously",
+          "year": 2019,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:ZPEGLoWMN242Dob6g",
+          "title": "Review of ‘Debate on Instrumental Convergence between LeCun, Russell, Bengio, Zador, and More’",
+          "year": 2021,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:2dt8miopNAvhKZPNf",
+          "title": "Alignment Newsletter #42",
+          "year": 2019,
+          "source": "AF"
+        },
+        {
+          "doc_id": "arxiv:1805.07914",
+          "title": "Imitating Latent Policies from Observation",
+          "year": 2018,
+          "source": "arXiv"
+        },
+        {
+          "doc_id": "af:Mt9ZwedTgfeac4pD9",
+          "title": "Alignment Newsletter #38",
+          "year": 2018,
+          "source": "AF"
+        },
+        {
+          "doc_id": "arxiv:2002.10221",
+          "title": "The Archimedean trap: Why traditional reinforcement learning will probably not yield AGI",
+          "year": 2020,
+          "source": "arXiv"
+        },
+        {
+          "doc_id": "af:GYmDaFgePMchYj6P7",
+          "title": "[AN #100]: What might go wrong if you learn a reward function while acting",
+          "year": 2020,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:MDSQEZeyakzAEKyGk",
+          "title": "The Alignment Newsletter #12: 06/​25/​18",
+          "year": 2018,
+          "source": "AF"
+        }
+      ],
+      "source_mix": {
+        "AF": 216,
+        "arXiv": 200
+      },
+      "year_mix": {
+        "2012": 1,
+        "2013": 1,
+        "2014": 2,
+        "2015": 6,
+        "2016": 22,
+        "2017": 20,
+        "2018": 101,
+        "2019": 103,
+        "2020": 84,
+        "2021": 59,
+        "2022": 17
+      }
+    },
+    {
+      "cluster": 2,
+      "label": "alignment foundations",
+      "label_source": "paper",
+      "kmeans_id": 4,
+      "n": 446,
+      "share_of_docs": 0.1713,
+      "paper_similarity": {
+        "agent alignment": 0.024,
+        "alignment foundations": 0.4544,
+        "tool alignment": 0.0558,
+        "AI governance": 0.0314,
+        "value alignment": 0.0987
+      },
+      "matched_paper_cluster": {
+        "cluster": 2,
+        "label": "alignment foundations",
+        "similarity": 0.4544,
+        "similarity_chance": 0.1713
+      },
+      "keeps_paper_label": true,
+      "top_authors": [
+        [
+          "S. Garrabrant",
+          66
+        ],
+        [
+          "J. Wentworth",
+          53
+        ],
+        [
+          "S. Armstrong",
+          46
+        ],
+        [
+          "A. Demski",
+          43
+        ],
+        [
+          "Diffractor",
+          31
+        ],
+        [
+          "V. Kosoy",
+          18
+        ],
+        [
+          "J. Taylor",
+          16
+        ],
+        [
+          "A. Flint",
+          10
+        ],
+        [
+          "D. Hobson",
+          10
+        ],
+        [
+          "A. Shimi",
+          9
+        ]
+      ],
+      "top_words": [
+        [
+          "time",
+          186
+        ],
+        [
+          "set",
+          183
+        ],
+        [
+          "output",
+          164
+        ],
+        [
+          "probability",
+          156
+        ],
+        [
+          "function",
+          153
+        ],
+        [
+          "way",
+          153
+        ],
+        [
+          "world",
+          136
+        ],
+        [
+          "think",
+          131
+        ],
+        [
+          "question",
+          129
+        ],
+        [
+          "thing",
+          126
+        ],
+        [
+          "different",
+          122
+        ],
+        [
+          "given",
+          122
+        ],
+        [
+          "make",
+          122
+        ],
+        [
+          "use",
+          119
+        ],
+        [
+          "two",
+          112
+        ],
+        [
+          "Let",
+          110
+        ],
+        [
+          "mathbb",
+          109
+        ],
+        [
+          "sentence",
+          109
+        ],
+        [
+          "work",
+          107
+        ],
+        [
+          "want",
+          100
+        ],
+        [
+          "proof",
+          97
+        ],
+        [
+          "first",
+          96
+        ],
+        [
+          "part",
+          96
+        ],
+        [
+          "sequence",
+          95
+        ],
+        [
+          "take",
+          95
+        ],
+        [
+          "say",
+          94
+        ],
+        [
+          "theory",
+          93
+        ],
+        [
+          "using",
+          89
+        ],
+        [
+          "action",
+          87
+        ],
+        [
+          "idea",
+          87
+        ]
+      ],
+      "titles_nearest_centroid": [
+        {
+          "doc_id": "af:rjvLpRzd8mqDyZmcF",
+          "title": "Comments on Allan Dafoe on AI Governance",
+          "year": 2021,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:uQHAJ7TdBbweRR5iS",
+          "title": "Conditioning, Counterfactuals, Exploration, and Gears",
+          "year": 2018,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:qqG2PdZ7pEcM6ev3S",
+          "title": "[Question] Instrumental Occam?",
+          "year": 2020,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:5bd75cc58225bf0670374fb4",
+          "title": "Asymptotic Logical Uncertainty: Irreducible Patterns",
+          "year": 2015,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:y5GftLezdozEHdXkL",
+          "title": "An Intuitive Guide to Garrabrant Induction",
+          "year": 2021,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:jyeYdBXAwsc4LPs7m",
+          "title": "Logical Uncertainty and Functional Decision Theory",
+          "year": 2018,
+          "source": "AF"
+        },
+        {
+          "doc_id": "arxiv:1510.03370",
+          "title": "Asymptotic Logical Uncertainty and The Benford Test",
+          "year": 2015,
+          "source": "arXiv"
+        },
+        {
+          "doc_id": "af:xJyY5QkQvNJpZLJRo",
+          "title": "Radical Probabilism",
+          "year": 2020,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:ZM63n353vh2ag7z4p",
+          "title": "Radical Probabilism [Transcript]",
+          "year": 2020,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:5bd75cc58225bf067037500d",
+          "title": "Asymptotic Logical Uncertainty: Self Reference",
+          "year": 2015,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:5bd75cc58225bf0670374ffc",
+          "title": "Asymptotic Logical Uncertainty: Uniform Coherence 2",
+          "year": 2015,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:Cu4v9MHGuhLnDQTuF",
+          "title": "Counterfactual Induction (Lemma 4)",
+          "year": 2019,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:5bd75cc58225bf0670374f6c",
+          "title": "Asymptotic Logical Uncertainty: The Benford Test",
+          "year": 2015,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:dNzhdiFE398KcGDc9",
+          "title": "Testing The Natural Abstraction Hypothesis: Project Update",
+          "year": 2021,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:KbCHcb8yyjAMFAAPJ",
+          "title": "When wishful thinking works",
+          "year": 2018,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:iBBK4j6RWC7znEiDv",
+          "title": "History of the Development of Logical Induction",
+          "year": 2018,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:5bd75cc58225bf067037556f",
+          "title": "A Loophole for Self-Applicative Soundness",
+          "year": 2018,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:xQYF3LR64NYn8vkoy",
+          "title": "Proofs Section 2.1 (Theorem 1, Lemmas)",
+          "year": 2020,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:fhbb8MGEs3t5dTCLD",
+          "title": "Logical Counterfactuals and Proposition graphs, Part 3",
+          "year": 2019,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:5bd75cc58225bf0670375465",
+          "title": "Some Criticisms of the Logical Induction paper",
+          "year": 2017,
+          "source": "AF"
+        }
+      ],
+      "source_mix": {
+        "AF": 422,
+        "arXiv": 24
+      },
+      "year_mix": {
+        "2009": 1,
+        "2013": 1,
+        "2014": 4,
+        "2015": 78,
+        "2016": 33,
+        "2017": 21,
+        "2018": 62,
+        "2019": 47,
+        "2020": 85,
+        "2021": 100,
+        "2022": 14
+      }
+    },
+    {
+      "cluster": 3,
+      "label": "tool alignment",
+      "label_source": "paper",
+      "kmeans_id": 1,
+      "n": 514,
+      "share_of_docs": 0.1975,
+      "paper_similarity": {
+        "agent alignment": 0.1167,
+        "alignment foundations": 0.0366,
+        "tool alignment": 0.6434,
+        "AI governance": 0.1124,
+        "value alignment": 0.1522
+      },
+      "matched_paper_cluster": {
+        "cluster": 3,
+        "label": "tool alignment",
+        "similarity": 0.6434,
+        "similarity_chance": 0.1975
+      },
+      "keeps_paper_label": true,
+      "top_authors": [
+        [
+          "R. Shah",
+          64
+        ],
+        [
+          "E. Hubinger",
+          21
+        ],
+        [
+          "P. Christiano",
+          21
+        ],
+        [
+          "J. Steinhardt",
+          14
+        ],
+        [
+          "D. Hendrycks",
+          12
+        ],
+        [
+          "I. Goodfellow",
+          10
+        ],
+        [
+          "Q. Le",
+          9
+        ],
+        [
+          "B. Lakshminarayanan",
+          8
+        ],
+        [
+          "J. Kaplan",
+          8
+        ],
+        [
+          "T. Brown",
+          8
+        ]
+      ],
+      "top_words": [
+        [
+          "neural network",
+          277
+        ],
+        [
+          "task",
+          254
+        ],
+        [
+          "performance",
+          229
+        ],
+        [
+          "paper",
+          222
+        ],
+        [
+          "training",
+          222
+        ],
+        [
+          "work",
+          216
+        ],
+        [
+          "dataset",
+          209
+        ],
+        [
+          "data",
+          197
+        ],
+        [
+          "machine learning",
+          194
+        ],
+        [
+          "method",
+          193
+        ],
+        [
+          "network",
+          170
+        ],
+        [
+          "new",
+          159
+        ],
+        [
+          "image",
+          153
+        ],
+        [
+          "use",
+          152
+        ],
+        [
+          "using",
+          146
+        ],
+        [
+          "GPT",
+          145
+        ],
+        [
+          "well",
+          142
+        ],
+        [
+          "different",
+          139
+        ],
+        [
+          "alignment",
+          138
+        ],
+        [
+          "make",
+          136
+        ],
+        [
+          "show",
+          135
+        ],
+        [
+          "find",
+          134
+        ],
+        [
+          "think",
+          134
+        ],
+        [
+          "robustness",
+          130
+        ],
+        [
+          "based",
+          128
+        ],
+        [
+          "algorithm",
+          127
+        ],
+        [
+          "might",
+          124
+        ],
+        [
+          "research",
+          124
+        ],
+        [
+          "result",
+          122
+        ],
+        [
+          "deep learning",
+          121
+        ]
+      ],
+      "titles_nearest_centroid": [
+        {
+          "doc_id": "af:r3AcHkAXPbjPwXFjc",
+          "title": "[AN #129]: Explaining double descent by measuring bias and variance",
+          "year": 2020,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:6kgBAJBGp5Yum8oGj",
+          "title": "[AN #139]: How the simplicity of reality explains the success of neural nets",
+          "year": 2021,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:YSFJosoHYFyXjoYWa",
+          "title": "Why Neural Networks Generalise, and Why They Are (Kind of) Bayesian",
+          "year": 2020,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:SXoHj7DTAjAsfJrcs",
+          "title": "[AN #76]: How dataset size affects robustness, and benchmarking safe exploration by measuring constraint violations",
+          "year": 2019,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:t2yeWvpGvzQ9sFrWc",
+          "title": "[AN #151]: How sparsity in the final layer makes a neural net debuggable",
+          "year": 2021,
+          "source": "AF"
+        },
+        {
+          "doc_id": "arxiv:1412.6980",
+          "title": "Adam: A Method for Stochastic Optimization",
+          "year": 2014,
+          "source": "arXiv"
+        },
+        {
+          "doc_id": "af:buhaT2pxsfLrknzxT",
+          "title": "[Preprint] The Computational Limits of Deep Learning",
+          "year": 2020,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:Sj9YurD9vwpfPErs2",
+          "title": "[AN #98]: Understanding neural net training by seeing which gradients were helpful",
+          "year": 2020,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:qE73pqxAZmeACsAdF",
+          "title": "A short introduction to machine learning",
+          "year": 2021,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:ZrCsaCXrMTgrX9GzK",
+          "title": "[AN #83]: Sample-efficient deep learning with ReMixMatch",
+          "year": 2020,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:Yt5wAXMc7D2zLpQqx",
+          "title": "[AN #140]: Theoretical models that predict scaling laws",
+          "year": 2021,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:jdMjzFf7tmT6ofLk9",
+          "title": "Alignment Newsletter #53",
+          "year": 2019,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:5p4ynEJQ8nXxp2sxC",
+          "title": "Parsing Chris Mingard on Neural Networks",
+          "year": 2021,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:H79dxa7XXMBhwqZLm",
+          "title": "[AN #148]: Analyzing generalization across more axes than just accuracy or loss",
+          "year": 2021,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:gYfgWSxCpFdk2cZfE",
+          "title": "The Alignment Problem: Machine Learning and Human Values",
+          "year": 2020,
+          "source": "AF"
+        },
+        {
+          "doc_id": "arxiv:1909.13371",
+          "title": "Gradient Descent: The Ultimate Optimizer",
+          "year": 2019,
+          "source": "arXiv"
+        },
+        {
+          "doc_id": "af:FRv7ryoqtvSuqBxuT",
+          "title": "Understanding \"Deep Double Descent\"",
+          "year": 2019,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:zFwie6AoPyqGmMSsc",
+          "title": "[AN #147]: An overview of the interpretability landscape",
+          "year": 2021,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:63nvBi4ooCAsKCphw",
+          "title": "Alignment Newsletter #16: 07/​23/​18",
+          "year": 2018,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:nGqzNC6uNueum2w8T",
+          "title": "Inductive biases stick around",
+          "year": 2019,
+          "source": "AF"
+        }
+      ],
+      "source_mix": {
+        "AF": 276,
+        "arXiv": 238
+      },
+      "year_mix": {
+        "2012": 1,
+        "2013": 3,
+        "2014": 5,
+        "2015": 9,
+        "2016": 9,
+        "2017": 8,
+        "2018": 82,
+        "2019": 100,
+        "2020": 100,
+        "2021": 161,
+        "2022": 36
+      }
+    },
+    {
+      "cluster": 4,
+      "label": "AI governance",
+      "label_source": "paper",
+      "kmeans_id": 2,
+      "n": 587,
+      "share_of_docs": 0.2255,
+      "paper_similarity": {
+        "agent alignment": 0.0188,
+        "alignment foundations": 0.0678,
+        "tool alignment": 0.1103,
+        "AI governance": 0.6246,
+        "value alignment": 0.3174
+      },
+      "matched_paper_cluster": {
+        "cluster": 4,
+        "label": "AI governance",
+        "similarity": 0.6246,
+        "similarity_chance": 0.2255
+      },
+      "keeps_paper_label": true,
+      "top_authors": [
+        [
+          "R. Shah",
+          70
+        ],
+        [
+          "S. Armstrong",
+          36
+        ],
+        [
+          "P. Christiano",
+          26
+        ],
+        [
+          "R. Ngo",
+          20
+        ],
+        [
+          "G. Worley III",
+          19
+        ],
+        [
+          "S. Byrnes",
+          17
+        ],
+        [
+          "D. Kokotajlo",
+          16
+        ],
+        [
+          "A. Shimi",
+          12
+        ],
+        [
+          "R. Yampolskiy",
+          11
+        ],
+        [
+          "W. Dai",
+          11
+        ]
+      ],
+      "top_words": [
+        [
+          "system",
+          556
+        ],
+        [
+          "alignment",
+          414
+        ],
+        [
+          "safety",
+          359
+        ],
+        [
+          "AGI",
+          322
+        ],
+        [
+          "think",
+          269
+        ],
+        [
+          "work",
+          268
+        ],
+        [
+          "research",
+          256
+        ],
+        [
+          "risk",
+          224
+        ],
+        [
+          "question",
+          198
+        ],
+        [
+          "might",
+          192
+        ],
+        [
+          "value",
+          186
+        ],
+        [
+          "humans",
+          181
+        ],
+        [
+          "paper",
+          180
+        ],
+        [
+          "way",
+          180
+        ],
+        [
+          "goal",
+          177
+        ],
+        [
+          "make",
+          177
+        ],
+        [
+          "may",
+          172
+        ],
+        [
+          "time",
+          160
+        ],
+        [
+          "people",
+          158
+        ],
+        [
+          "particular",
+          153
+        ],
+        [
+          "want",
+          153
+        ],
+        [
+          "idea",
+          151
+        ],
+        [
+          "researcher",
+          144
+        ],
+        [
+          "argument",
+          143
+        ],
+        [
+          "first",
+          140
+        ],
+        [
+          "world",
+          139
+        ],
+        [
+          "seem",
+          135
+        ],
+        [
+          "different",
+          133
+        ],
+        [
+          "use",
+          130
+        ],
+        [
+          "discussion",
+          128
+        ]
+      ],
+      "titles_nearest_centroid": [
+        {
+          "doc_id": "af:mJ5oNYnkYrd4sD5uE",
+          "title": "Clarifying some key hypotheses in AI alignment",
+          "year": 2019,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:9et86yPRk6RinJNt3",
+          "title": "[AN #95]: A framework for thinking about how to make AI go well",
+          "year": 2020,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:5bd75cc58225bf06703752a1",
+          "title": "My recent posts",
+          "year": 2016,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:8NPx9FH2Zbv9gd9rX",
+          "title": "Alignment Newsletter #50",
+          "year": 2019,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:Z2rkdEAJ9MvYPBeYW",
+          "title": "Thoughts on Iason Gabriel’s Artificial Intelligence, Values, and Alignment",
+          "year": 2021,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:5WECpYABCT62TJrhY",
+          "title": "Will AI undergo discontinuous progress?",
+          "year": 2020,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:C9vj5ZX3KsgFfwXAN",
+          "title": "AXRP Episode 7 - Side Effects with Victoria Krakovna",
+          "year": 2021,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:pjTF49Rnc878jZSAZ",
+          "title": "[AN #107]: The convergent instrumental subgoals of goal-directed agents",
+          "year": 2020,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:Aipqop4XpqPeGpWNi",
+          "title": "Alignment Newsletter #47",
+          "year": 2019,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:MxHiYZJjYm53ATxhb",
+          "title": "[AN #122]: Arguing for AGI-driven existential risk from first principles",
+          "year": 2020,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:bnY3L48TtDrKTzGRb",
+          "title": "AI Safety \"Success Stories\"",
+          "year": 2019,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:MMvbNuAis3SSphu7D",
+          "title": "[AN #59] How arguments for AI risk have changed over time",
+          "year": 2019,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:vBoq5yd7qbYoGKCZK",
+          "title": "Why I’m co-founding Aligned AI",
+          "year": 2022,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:X2fRsTjd2kQ89pipE",
+          "title": "[AN #74]: Separating beneficial AI into competence, alignment, and coping with impacts",
+          "year": 2019,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:gToGqwS9z2QFvwJ7b",
+          "title": "[AN #103]: ARCHES: an agenda for existential safety, and combining natural language with deep RL",
+          "year": 2020,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:Jo2LWuuGEGHHfGZCM",
+          "title": "Naturalism and AI alignment",
+          "year": 2021,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:wyYubb3eC5FS365nk",
+          "title": "[Question] How do we prepare for final crunch time?",
+          "year": 2021,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:NqQxTn5MKEYhSnbuB",
+          "title": "Goodhart’s Curse and Limitations on AI Alignment",
+          "year": 2019,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:JbcWQCxKWn3y49bNB",
+          "title": "Disentangling arguments for the importance of AI safety",
+          "year": 2019,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:kxPiL4zNSPR249wsC",
+          "title": "[AN #114]: Theory-inspired safety solutions for powerful Bayesian RL agents",
+          "year": 2020,
+          "source": "AF"
+        }
+      ],
+      "source_mix": {
+        "AF": 477,
+        "arXiv": 110
+      },
+      "year_mix": {
+        "2010": 1,
+        "2013": 1,
+        "2014": 3,
+        "2015": 13,
+        "2016": 12,
+        "2017": 20,
+        "2018": 70,
+        "2019": 117,
+        "2020": 152,
+        "2021": 168,
+        "2022": 30
+      }
+    },
+    {
+      "cluster": 5,
+      "label": "value alignment",
+      "label_source": "paper",
+      "kmeans_id": 0,
+      "n": 640,
+      "share_of_docs": 0.2459,
+      "paper_similarity": {
+        "agent alignment": 0.0907,
+        "alignment foundations": 0.3911,
+        "tool alignment": 0.0774,
+        "AI governance": 0.1775,
+        "value alignment": 0.2516
+      },
+      "matched_paper_cluster": {
+        "cluster": 5,
+        "label": "value alignment",
+        "similarity": 0.2516,
+        "similarity_chance": 0.2459
+      },
+      "keeps_paper_label": true,
+      "top_authors": [
+        [
+          "S. Armstrong",
+          143
+        ],
+        [
+          "A. Demski",
+          44
+        ],
+        [
+          "A. Turner",
+          34
+        ],
+        [
+          "J. Taylor",
+          24
+        ],
+        [
+          "S. Garrabrant",
+          23
+        ],
+        [
+          "J. Wentworth",
+          16
+        ],
+        [
+          "C. Leong",
+          15
+        ],
+        [
+          "C. Steiner",
+          14
+        ],
+        [
+          "A. Flint",
+          13
+        ],
+        [
+          "A. Shimi",
+          12
+        ]
+      ],
+      "top_words": [
+        [
+          "action",
+          308
+        ],
+        [
+          "value",
+          289
+        ],
+        [
+          "agents",
+          279
+        ],
+        [
+          "preference",
+          273
+        ],
+        [
+          "way",
+          268
+        ],
+        [
+          "world",
+          241
+        ],
+        [
+          "make",
+          214
+        ],
+        [
+          "think",
+          211
+        ],
+        [
+          "want",
+          205
+        ],
+        [
+          "thing",
+          191
+        ],
+        [
+          "utility function",
+          181
+        ],
+        [
+          "time",
+          180
+        ],
+        [
+          "decision theory",
+          179
+        ],
+        [
+          "different",
+          178
+        ],
+        [
+          "goal",
+          177
+        ],
+        [
+          "humans",
+          170
+        ],
+        [
+          "two",
+          169
+        ],
+        [
+          "use",
+          168
+        ],
+        [
+          "system",
+          162
+        ],
+        [
+          "possible",
+          161
+        ],
+        [
+          "work",
+          159
+        ],
+        [
+          "might",
+          157
+        ],
+        [
+          "case",
+          156
+        ],
+        [
+          "seem",
+          156
+        ],
+        [
+          "argument",
+          155
+        ],
+        [
+          "problems",
+          152
+        ],
+        [
+          "question",
+          152
+        ],
+        [
+          "ll",
+          150
+        ],
+        [
+          "first",
+          148
+        ],
+        [
+          "player",
+          148
+        ]
+      ],
+      "titles_nearest_centroid": [
+        {
+          "doc_id": "af:sHpiiZS2gPgoPnijX",
+          "title": "Conclusion to ‘Reframing Impact’",
+          "year": 2020,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:5bd75cc58225bf0670374efd",
+          "title": "Forum Digest: Updateless Decision Theory",
+          "year": 2015,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:so78tQvTCaBgw4bfL",
+          "title": "Figuring out what Alice wants, part I",
+          "year": 2018,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:N2NebPD78ioyWHhNm",
+          "title": "Some Existing Selection Theorems",
+          "year": 2021,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:mdQEraEZQLg7jtozn",
+          "title": "Subagents and impact measures, full and fully illustrated",
+          "year": 2020,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:hhNH3knNHgdkonAKB",
+          "title": "An environment for studying counterfactuals",
+          "year": 2018,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:vrJBQZJpvswXFFkcd",
+          "title": "Decision Theory is multifaceted",
+          "year": 2020,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:o7MXZgx3SGpqSxHYZ",
+          "title": "No, I won’t go there, it feels like you’re trying to Pascal-mug me",
+          "year": 2018,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:A8iGaZ3uHNNGgJeaD",
+          "title": "An Orthodox Case Against Utility Functions",
+          "year": 2020,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:FBbHEjkZzdupcjkna",
+          "title": "MIRI/​OP exchange about decision theory",
+          "year": 2021,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:5bd75cc58225bf0670375041",
+          "title": "A first look at the hard problem of corrigibility",
+          "year": 2015,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:G2Lne2Fi7Qra5Lbuf",
+          "title": "Selection Theorems: A Program For Understanding Agents",
+          "year": 2021,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:FkMPXiomjGBjMfosg",
+          "title": "AXRP Episode 5 - Infra-Bayesianism with Vanessa Kosoy",
+          "year": 2021,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:kczouh3rvEoxJWFh5",
+          "title": "\"embedded self-justification,\" or something like that",
+          "year": 2019,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:B6SstsM3cdKTaicbj",
+          "title": "Choosing to Choose?",
+          "year": 2018,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:PADPJ3xac5ogjEGwA",
+          "title": "Defeating Goodhart and the \"closest unblocked strategy\" problem",
+          "year": 2019,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:j7kyt6sHEjukRND8B",
+          "title": "Which counterfactuals should an AI follow?",
+          "year": 2021,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:5bd75cc58225bf0670375158",
+          "title": "The many counterfactuals of counterfactual mugging",
+          "year": 2016,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:jrrZids4LPiLuLzpu",
+          "title": "In theory: does building the subagent have an \"impact\"?",
+          "year": 2020,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:7kuhXtwFdXvD2Ngie",
+          "title": "Competent Preferences",
+          "year": 2021,
+          "source": "AF"
+        }
+      ],
+      "source_mix": {
+        "AF": 610,
+        "arXiv": 30
+      },
+      "year_mix": {
+        "2011": 3,
+        "2013": 2,
+        "2014": 11,
+        "2015": 36,
+        "2016": 22,
+        "2017": 59,
+        "2018": 88,
+        "2019": 143,
+        "2020": 128,
+        "2021": 135,
+        "2022": 13
+      }
+    }
+  ]
+}

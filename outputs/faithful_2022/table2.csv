@@ -1,0 +1,26 @@
+cluster,label,n,paper_n,rank,researcher,articles,paper_researcher,paper_articles,label_ambiguous
+1,agent alignment,504,567,1,R. Shah,48,S. Levine,55,
+1,agent alignment,504,567,2,S. Armstrong,40,P. Abbeel,34,
+1,agent alignment,504,567,3,S. Levine,30,A. Dragan,29,
+1,agent alignment,504,567,4,A. Dragan,25,S. Russell,23,
+1,agent alignment,504,567,5,P. Abbeel,16,S. Armstrong,22,
+2,alignment foundations,1049,988,1,S. Armstrong,162,S. Armstrong,154,
+2,alignment foundations,1049,988,2,S. Garrabrant,90,S. Garrabrant,95,
+2,alignment foundations,1049,988,3,A. Demski,84,A. Demski,94,
+2,alignment foundations,1049,988,4,J. Wentworth,64,J. Wentworth,57,
+2,alignment foundations,1049,988,5,Diffractor,44,Diffractor,44,
+3,tool alignment,489,593,1,R. Shah,35,J. Steinhardt,20,
+3,tool alignment,489,593,2,E. Hubinger,19,D. Hendrycks,17,
+3,tool alignment,489,593,3,D. Hendrycks,13,E. Hubinger,14,
+3,tool alignment,489,593,4,J. Steinhardt,13,P. Christiano,13,
+3,tool alignment,489,593,5,P. Christiano,12,P. Kohli,11,
+4,AI governance,612,383,1,S. Armstrong,43,D. Kokotajlo,21,its top 5 hold 5 of paper value alignment's top 5 and 1 of paper AI governance's
+4,AI governance,612,383,2,R. Shah,34,A. Dafoe,19,its top 5 hold 5 of paper value alignment's top 5 and 1 of paper AI governance's
+4,AI governance,612,383,3,S. Byrnes,25,G. Worley,11,its top 5 hold 5 of paper value alignment's top 5 and 1 of paper AI governance's
+4,AI governance,612,383,4,R. Ngo,22,J. Clark,10,its top 5 hold 5 of paper value alignment's top 5 and 1 of paper AI governance's
+4,AI governance,612,383,5,P. Christiano,17,S. Armstrong,9,its top 5 hold 5 of paper value alignment's top 5 and 1 of paper AI governance's
+5,value alignment,431,670,1,R. Shah,78,S. Armstrong,54,"closest to paper AI governance (similarity 0.241 vs 0.171 for paper value alignment); cluster 2 is about as close or closer to paper value alignment (0.269 vs 0.171); cluster 4 is about as close or closer to paper value alignment (0.296 vs 0.171), and its top 5 hold more of the paper's value alignment researchers (P. Christiano, R. Ngo, R. Shah, S. Armstrong, S. Byrnes; this cluster's top 5 hold 3); cluster 1 is about as close or closer to paper value alignment (0.165 vs 0.171)"
+5,value alignment,431,670,2,P. Christiano,25,S. Byrnes,32,"closest to paper AI governance (similarity 0.241 vs 0.171 for paper value alignment); cluster 2 is about as close or closer to paper value alignment (0.269 vs 0.171); cluster 4 is about as close or closer to paper value alignment (0.296 vs 0.171), and its top 5 hold more of the paper's value alignment researchers (P. Christiano, R. Ngo, R. Shah, S. Armstrong, S. Byrnes; this cluster's top 5 hold 3); cluster 1 is about as close or closer to paper value alignment (0.165 vs 0.171)"
+5,value alignment,431,670,3,S. Armstrong,16,P. Christiano,29,"closest to paper AI governance (similarity 0.241 vs 0.171 for paper value alignment); cluster 2 is about as close or closer to paper value alignment (0.269 vs 0.171); cluster 4 is about as close or closer to paper value alignment (0.296 vs 0.171), and its top 5 hold more of the paper's value alignment researchers (P. Christiano, R. Ngo, R. Shah, S. Armstrong, S. Byrnes; this cluster's top 5 hold 3); cluster 1 is about as close or closer to paper value alignment (0.165 vs 0.171)"
+5,value alignment,431,670,4,A. Shimi,14,R. Ngo,25,"closest to paper AI governance (similarity 0.241 vs 0.171 for paper value alignment); cluster 2 is about as close or closer to paper value alignment (0.269 vs 0.171); cluster 4 is about as close or closer to paper value alignment (0.296 vs 0.171), and its top 5 hold more of the paper's value alignment researchers (P. Christiano, R. Ngo, R. Shah, S. Armstrong, S. Byrnes; this cluster's top 5 hold 3); cluster 1 is about as close or closer to paper value alignment (0.165 vs 0.171)"
+5,value alignment,431,670,5,J. Wentworth,14,R. Shah,25,"closest to paper AI governance (similarity 0.241 vs 0.171 for paper value alignment); cluster 2 is about as close or closer to paper value alignment (0.269 vs 0.171); cluster 4 is about as close or closer to paper value alignment (0.296 vs 0.171), and its top 5 hold more of the paper's value alignment researchers (P. Christiano, R. Ngo, R. Shah, S. Armstrong, S. Byrnes; this cluster's top 5 hold 3); cluster 1 is about as close or closer to paper value alignment (0.165 vs 0.171)"

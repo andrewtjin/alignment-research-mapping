@@ -1,0 +1,1706 @@
+{
+  "run": "faithful_extended",
+  "k": 5,
+  "n_docs": 39979,
+  "assignment_hash": "b004d862db",
+  "label_threshold": 0.15,
+  "rule": "a cluster keeps the paper label of its one-to-one top-author match when the matched similarity is >= label_threshold; otherwise it is named in config/cluster_names.json under runs.faithful_extended.k5 = {\"assignment\": \"b004d862db\", \"names\": {\"<cluster>\": \"<name>\"}}",
+  "paper_labels_kept": 4,
+  "clusters": [
+    {
+      "cluster": 1,
+      "label": "agent alignment",
+      "label_source": "paper",
+      "kmeans_id": 2,
+      "n": 5963,
+      "share_of_docs": 0.1492,
+      "paper_similarity": {
+        "agent alignment": 0.6856,
+        "alignment foundations": 0.0348,
+        "tool alignment": 0.0674,
+        "AI governance": 0.0396,
+        "value alignment": 0.1246
+      },
+      "matched_paper_cluster": {
+        "cluster": 1,
+        "label": "agent alignment",
+        "similarity": 0.6856,
+        "similarity_chance": 0.1492
+      },
+      "keeps_paper_label": true,
+      "top_authors": [
+        [
+          "P. Abbeel",
+          102
+        ],
+        [
+          "S. Levine",
+          86
+        ],
+        [
+          "A. Dragan",
+          68
+        ],
+        [
+          "R. Shah",
+          64
+        ],
+        [
+          "C. Finn",
+          43
+        ],
+        [
+          "D. Sadigh",
+          35
+        ],
+        [
+          "S. Armstrong",
+          35
+        ],
+        [
+          "P. Stone",
+          33
+        ],
+        [
+          "S. Russell",
+          31
+        ],
+        [
+          "J. Foerster",
+          30
+        ]
+      ],
+      "top_words": [
+        [
+          "reinforcement learning",
+          4835
+        ],
+        [
+          "task",
+          4005
+        ],
+        [
+          "environment",
+          2898
+        ],
+        [
+          "agents",
+          2870
+        ],
+        [
+          "system",
+          2737
+        ],
+        [
+          "action",
+          2333
+        ],
+        [
+          "method",
+          2250
+        ],
+        [
+          "policy",
+          2178
+        ],
+        [
+          "using",
+          2104
+        ],
+        [
+          "based",
+          2055
+        ],
+        [
+          "state",
+          1980
+        ],
+        [
+          "framework",
+          1968
+        ],
+        [
+          "behavior",
+          1955
+        ],
+        [
+          "reward",
+          1912
+        ],
+        [
+          "propose",
+          1899
+        ],
+        [
+          "approach",
+          1870
+        ],
+        [
+          "training",
+          1861
+        ],
+        [
+          "robot",
+          1824
+        ],
+        [
+          "learn",
+          1766
+        ],
+        [
+          "show",
+          1746
+        ],
+        [
+          "reasoning",
+          1706
+        ],
+        [
+          "algorithm",
+          1680
+        ],
+        [
+          "multi",
+          1652
+        ],
+        [
+          "LLM",
+          1629
+        ],
+        [
+          "performance",
+          1581
+        ],
+        [
+          "use",
+          1570
+        ],
+        [
+          "planning",
+          1494
+        ],
+        [
+          "introduce",
+          1436
+        ],
+        [
+          "work",
+          1417
+        ],
+        [
+          "paper",
+          1408
+        ]
+      ],
+      "titles_nearest_centroid": [
+        {
+          "doc_id": "arxiv:1901.10995",
+          "title": "Go-Explore: a New Approach for Hard-Exploration Problems",
+          "year": 2019,
+          "source": "arXiv"
+        },
+        {
+          "doc_id": "arxiv:2307.05979",
+          "title": "Transformers in Reinforcement Learning: A Survey",
+          "year": 2023,
+          "source": "arXiv"
+        },
+        {
+          "doc_id": "arxiv:2203.08542",
+          "title": "Lazy-MDPs: Towards Interpretable Reinforcement Learning by Learning When to Act",
+          "year": 2022,
+          "source": "arXiv"
+        },
+        {
+          "doc_id": "arxiv:2312.03814",
+          "title": "Pearl: A Production-ready Reinforcement Learning Agent",
+          "year": 2023,
+          "source": "arXiv"
+        },
+        {
+          "doc_id": "arxiv:1710.11089",
+          "title": "Eigenoption Discovery through the Deep Successor Representation",
+          "year": 2017,
+          "source": "arXiv"
+        },
+        {
+          "doc_id": "arxiv:2301.07608",
+          "title": "Human-Timescale Adaptation in an Open-Ended Task Space",
+          "year": 2023,
+          "source": "arXiv"
+        },
+        {
+          "doc_id": "arxiv:2602.05327",
+          "title": "ProAct: Agentic Lookahead in Interactive Environments",
+          "year": 2026,
+          "source": "arXiv"
+        },
+        {
+          "doc_id": "arxiv:2104.10159",
+          "title": "MBRL-Lib: A Modular Library for Model-based Reinforcement Learning",
+          "year": 2021,
+          "source": "arXiv"
+        },
+        {
+          "doc_id": "arxiv:2509.02547",
+          "title": "The Landscape of Agentic Reinforcement Learning for LLMs: A Survey",
+          "year": 2025,
+          "source": "arXiv"
+        },
+        {
+          "doc_id": "arxiv:2601.12538",
+          "title": "A Survey of Agentic Reasoning for Large Language Models: Towards Recursively Self-Improving and Collective Agents",
+          "year": 2026,
+          "source": "arXiv"
+        },
+        {
+          "doc_id": "arxiv:2405.19883",
+          "title": "From Words to Actions: Unveiling the Theoretical Underpinnings of LLM-Driven Autonomous Systems",
+          "year": 2024,
+          "source": "arXiv"
+        },
+        {
+          "doc_id": "arxiv:2010.14274",
+          "title": "Behavior Priors for Efficient Reinforcement Learning",
+          "year": 2020,
+          "source": "arXiv"
+        },
+        {
+          "doc_id": "arxiv:2508.05619",
+          "title": "The Missing Reward: Active Inference in the Era of Experience",
+          "year": 2025,
+          "source": "arXiv"
+        },
+        {
+          "doc_id": "arxiv:2108.13696",
+          "title": "Phy-Q: A Testbed for Physical Reasoning",
+          "year": 2021,
+          "source": "arXiv"
+        },
+        {
+          "doc_id": "arxiv:2610.37926",
+          "title": "GARDEN: Generalist Autonomous Reward Design Through Evidence Navigation for Cooperative Multi-Agent Reinforcement Learning",
+          "year": 2026,
+          "source": "arXiv"
+        },
+        {
+          "doc_id": "arxiv:2512.24873",
+          "title": "Let It Flow: Agentic Crafting on Rock and Roll, Building the ROME Model within an Open Agentic Learning Ecosystem",
+          "year": 2025,
+          "source": "arXiv"
+        },
+        {
+          "doc_id": "arxiv:2509.13368",
+          "title": "$Agent^2$: An Agent-Generates-Agent Framework for Reinforcement Learning Automation",
+          "year": 2025,
+          "source": "arXiv"
+        },
+        {
+          "doc_id": "arxiv:2107.12808",
+          "title": "Open-Ended Learning Leads to Generally Capable Agents",
+          "year": 2021,
+          "source": "arXiv"
+        },
+        {
+          "doc_id": "arxiv:2509.03206",
+          "title": "Autonomous Learning From Success and Failure: Goal-Conditioned Supervised Learning with Negative Feedback",
+          "year": 2025,
+          "source": "arXiv"
+        },
+        {
+          "doc_id": "arxiv:2501.10593",
+          "title": "ColorGrid: A Multi-Agent Non-Stationary Environment for Goal Inference and Assistance",
+          "year": 2025,
+          "source": "arXiv"
+        }
+      ],
+      "source_mix": {
+        "arXiv": 5470,
+        "AF": 317,
+        "LW": 167,
+        "EAF": 9
+      },
+      "year_mix": {
+        "1994": 1,
+        "1995": 1,
+        "2002": 1,
+        "2007": 1,
+        "2008": 2,
+        "2009": 3,
+        "2010": 12,
+        "2011": 16,
+        "2012": 16,
+        "2013": 30,
+        "2014": 25,
+        "2015": 31,
+        "2016": 88,
+        "2017": 147,
+        "2018": 353,
+        "2019": 416,
+        "2020": 510,
+        "2021": 589,
+        "2022": 467,
+        "2023": 381,
+        "2024": 518,
+        "2025": 907,
+        "2026": 1448
+      }
+    },
+    {
+      "cluster": 2,
+      "label": "alignment foundations",
+      "label_source": "paper",
+      "kmeans_id": 4,
+      "n": 7691,
+      "share_of_docs": 0.1924,
+      "paper_similarity": {
+        "agent alignment": 0.1403,
+        "alignment foundations": 0.8362,
+        "tool alignment": 0.1782,
+        "AI governance": 0.2082,
+        "value alignment": 0.4177
+      },
+      "matched_paper_cluster": {
+        "cluster": 2,
+        "label": "alignment foundations",
+        "similarity": 0.8362,
+        "similarity_chance": 0.1924
+      },
+      "keeps_paper_label": true,
+      "top_authors": [
+        [
+          "S. Armstrong",
+          299
+        ],
+        [
+          "J. Wentworth",
+          128
+        ],
+        [
+          "A. Demski",
+          127
+        ],
+        [
+          "S. Garrabrant",
+          107
+        ],
+        [
+          "J. Taylor",
+          58
+        ],
+        [
+          "Zvi",
+          58
+        ],
+        [
+          "A. Turner",
+          57
+        ],
+        [
+          "Diffractor",
+          57
+        ],
+        [
+          "J. Halpern",
+          55
+        ],
+        [
+          "N. Nanda",
+          50
+        ]
+      ],
+      "top_words": [
+        [
+          "system",
+          3456
+        ],
+        [
+          "agents",
+          2520
+        ],
+        [
+          "value",
+          2081
+        ],
+        [
+          "think",
+          1841
+        ],
+        [
+          "based",
+          1808
+        ],
+        [
+          "use",
+          1761
+        ],
+        [
+          "way",
+          1757
+        ],
+        [
+          "work",
+          1752
+        ],
+        [
+          "make",
+          1691
+        ],
+        [
+          "world",
+          1673
+        ],
+        [
+          "paper",
+          1652
+        ],
+        [
+          "reasoning",
+          1622
+        ],
+        [
+          "using",
+          1601
+        ],
+        [
+          "goal",
+          1569
+        ],
+        [
+          "time",
+          1566
+        ],
+        [
+          "alignment",
+          1539
+        ],
+        [
+          "action",
+          1528
+        ],
+        [
+          "may",
+          1528
+        ],
+        [
+          "LLM",
+          1521
+        ],
+        [
+          "question",
+          1504
+        ],
+        [
+          "show",
+          1502
+        ],
+        [
+          "people",
+          1477
+        ],
+        [
+          "humans",
+          1463
+        ],
+        [
+          "set",
+          1412
+        ],
+        [
+          "result",
+          1409
+        ],
+        [
+          "framework",
+          1347
+        ],
+        [
+          "even",
+          1343
+        ],
+        [
+          "information",
+          1338
+        ],
+        [
+          "two",
+          1327
+        ],
+        [
+          "theory",
+          1306
+        ]
+      ],
+      "titles_nearest_centroid": [
+        {
+          "doc_id": "af:so78tQvTCaBgw4bfL",
+          "title": "Figuring out what Alice wants, part I",
+          "year": 2018,
+          "source": "AF"
+        },
+        {
+          "doc_id": "lw:geu5GAbJyXqDShT9P",
+          "title": "Cognitive Tech from Algorithmic Information Theory",
+          "year": 2025,
+          "source": "LW"
+        },
+        {
+          "doc_id": "arxiv:2206.14576",
+          "title": "Using cognitive psychology to understand GPT-3",
+          "year": 2022,
+          "source": "arXiv"
+        },
+        {
+          "doc_id": "af:wXbSAKu2AcohaK2Gt",
+          "title": "UDT shows that decision theory is more puzzling than ever",
+          "year": 2023,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:rQDYQrDjPGqjrf8Mk",
+          "title": "Bridging Expected Utility Maximization and Optimization",
+          "year": 2022,
+          "source": "AF"
+        },
+        {
+          "doc_id": "lw:MfdaizeH8z8civPHe",
+          "title": "AI #174: You’re It",
+          "year": 2026,
+          "source": "LW"
+        },
+        {
+          "doc_id": "lw:DkH3N5aGfZeJSvfwu",
+          "title": "Two Paths from Logical Induction: Part 0",
+          "year": 2026,
+          "source": "LW"
+        },
+        {
+          "doc_id": "af:hhNH3knNHgdkonAKB",
+          "title": "An environment for studying counterfactuals",
+          "year": 2018,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:kczouh3rvEoxJWFh5",
+          "title": "\"embedded self-justification,\" or something like that",
+          "year": 2019,
+          "source": "AF"
+        },
+        {
+          "doc_id": "af:5bd75cc58225bf0670374efd",
+          "title": "Forum Digest: Updateless Decision Theory",
+          "year": 2015,
+          "source": "AF"
+        },
+        {
+          "doc_id": "lw:FtNFhuXXtmSjnNvE7",
+          "title": "Goal retention discussion with Eliezer",
+          "year": 2014,
+          "source": "LW"
+        },
+        {
+          "doc_id": "lw:85vgwYgNta65oK4zL",
+          "title": "Agency is not a natural kind (and why that might matter for alignment)",
+          "year": 2026,
+          "source": "LW"
+        },
+        {
+          "doc_id": "af:rjvLpRzd8mqDyZmcF",
+          "title": "Comments on Allan Dafoe on AI Governance",
+          "year": 2021,
+          "source": "AF"
+        },
+        {
+          "doc_id": "lw:tLgqAaJpysqHR4Gds",
+          "title": "Acausal interactions: What they are, why they matter, and what to do about them",
+          "year": 2026,
+          "source": "LW"
+        },
+        {
+          "doc_id": "af:N2NebPD78ioyWHhNm",
+          "title": "Some Existing Selection Theorems",
+          "year": 2021,
+          "source": "AF"
+        },
+        {
+          "doc_id": "arxiv:2510.21623",
+          "title": "The Universal Landscape of Human Reasoning",
+          "year": 2025,
+          "source": "arXiv"
+        },
+        {
+          "doc_id": "lw:tiftX2exZbrc3pNJt",
+          "title": "Crystal Healing — or the Origins of Expected Utility Maximizers",
+          "year": 2023,
+          "source": "LW"
+        },
+        {
+          "doc_id": "arxiv:2606.12721",
+          "title": "The Theory of Mind Utility: A Formal Account of Mentalizing",
+          "year": 2026,
+          "source": "arXiv"
+        },
+        {
+          "doc_id": "lw:JKexLeze9kNhCYYzT",
+          "title": "Elementary Condensation",
+          "year": 2026,
+          "source": "LW"
+        },
+        {
+          "doc_id": "lw:BWLKRMQn3DFcQg6of",
+          "title": "FLI And Eliezer Should Reach Consensus",
+          "year": 2023,
+          "source": "LW"
+        }
+      ],
+      "source_mix": {
+        "arXiv": 3536,
+        "AF": 2090,
+        "LW": 1814,
+        "EAF": 251
+      },
+      "year_mix": {
+        "1995": 4,
+        "1996": 2,
+        "1997": 5,
+        "1998": 3,
+        "1999": 2,
+        "2000": 16,
+        "2001": 2,
+        "2002": 23,
+        "2003": 14,
+        "2004": 13,
+        "2005": 11,
+        "2006": 13,
+        "2007": 18,
+        "2008": 30,
+        "2009": 30,
+        "2010": 41,
+        "2011": 82,
+        "2012": 85,
+        "2013": 303,
+        "2014": 127,
+        "2015": 230,
+        "2016": 208,
+        "2017": 271,
+        "2018": 333,
+        "2019": 391,
+        "2020": 507,
+        "2021": 552,
+        "2022": 732,
+        "2023": 818,
+        "2024": 616,
+        "2025": 956,
+        "2026": 1253
+      }
+    },
+    {
+      "cluster": 3,
+      "label": "tool alignment",
+      "label_source": "paper",
+      "kmeans_id": 0,
+      "n": 9065,
+      "share_of_docs": 0.2267,
+      "paper_similarity": {
+        "agent alignment": 0.0905,
+        "alignment foundations": 0.0307,
+        "tool alignment": 0.4569,
+        "AI governance": 0.1294,
+        "value alignment": 0.14
+      },
+      "matched_paper_cluster": {
+        "cluster": 3,
+        "label": "tool alignment",
+        "similarity": 0.4569,
+        "similarity_chance": 0.2267
+      },
+      "keeps_paper_label": true,
+      "top_authors": [
+        [
+          "R. Shah",
+          97
+        ],
+        [
+          "N. Nanda",
+          79
+        ],
+        [
+          "Zvi",
+          48
+        ],
+        [
+          "E. Hubinger",
+          43
+        ],
+        [
+          "D. Hendrycks",
+          41
+        ],
+        [
+          "J. Steinhardt",
+          38
+        ],
+        [
+          "E. Perez",
+          36
+        ],
+        [
+          "Y. Liu",
+          35
+        ],
+        [
+          "B. Li",
+          33
+        ],
+        [
+          "F. Roger",
+          31
+        ]
+      ],
+      "top_words": [
+        [
+          "LLM",
+          6484
+        ],
+        [
+          "Large Language",
+          4037
+        ],
+        [
+          "task",
+          3949
+        ],
+        [
+          "data",
+          3193
+        ],
+        [
+          "system",
+          3111
+        ],
+        [
+          "using",
+          3080
+        ],
+        [
+          "reasoning",
+          2885
+        ],
+        [
+          "method",
+          2877
+        ],
+        [
+          "dataset",
+          2716
+        ],
+        [
+          "training",
+          2647
+        ],
+        [
+          "performance",
+          2588
+        ],
+        [
+          "based",
+          2549
+        ],
+        [
+          "language",
+          2406
+        ],
+        [
+          "benchmark",
+          2334
+        ],
+        [
+          "framework",
+          2216
+        ],
+        [
+          "show",
+          2190
+        ],
+        [
+          "work",
+          2189
+        ],
+        [
+          "introduce",
+          2150
+        ],
+        [
+          "propose",
+          2118
+        ],
+        [
+          "paper",
+          2099
+        ],
+        [
+          "use",
+          2086
+        ],
+        [
+          "alignment",
+          1934
+        ],
+        [
+          "text",
+          1928
+        ],
+        [
+          "neural network",
+          1901
+        ],
+        [
+          "image",
+          1888
+        ],
+        [
+          "evaluation",
+          1712
+        ],
+        [
+          "approach",
+          1710
+        ],
+        [
+          "accuracy",
+          1703
+        ],
+        [
+          "machine learning",
+          1630
+        ],
+        [
+          "fine tuning",
+          1615
+        ]
+      ],
+      "titles_nearest_centroid": [
+        {
+          "doc_id": "arxiv:2605.17046",
+          "title": "1GC-7RC: One Graphic Card -- Seven Research Challenges! How Good Are AI Agents at Doing Your Job?",
+          "year": 2026,
+          "source": "arXiv"
+        },
+        {
+          "doc_id": "arxiv:2412.01621",
+          "title": "NYT-Connections: A Deceptively Simple Text Classification Task that Stumps System-1 Thinkers",
+          "year": 2024,
+          "source": "arXiv"
+        },
+        {
+          "doc_id": "lw:2tKbDKGLXtEHGtGLn",
+          "title": "AI #77: A Few Upgrades",
+          "year": 2024,
+          "source": "LW"
+        },
+        {
+          "doc_id": "arxiv:2405.07436",
+          "title": "Can Language Models Explain Their Own Classification Behavior?",
+          "year": 2024,
+          "source": "arXiv"
+        },
+        {
+          "doc_id": "arxiv:2506.18156",
+          "title": "AI Through the Human Lens: Investigating Cognitive Theories in Machine Psychology",
+          "year": 2025,
+          "source": "arXiv"
+        },
+        {
+          "doc_id": "arxiv:2605.17028",
+          "title": "PARALLAX: Separating Genuine Hallucination Detection from Benchmark Construction Artifacts",
+          "year": 2026,
+          "source": "arXiv"
+        },
+        {
+          "doc_id": "arxiv:2603.16430",
+          "title": "EngGPT2: Sovereign, Efficient and Open Intelligence",
+          "year": 2026,
+          "source": "arXiv"
+        },
+        {
+          "doc_id": "lw:Q9ewXs8pQSAX5vL7H",
+          "title": "AI in 2025: gestalt",
+          "year": 2025,
+          "source": "LW"
+        },
+        {
+          "doc_id": "arxiv:2512.24661",
+          "title": "Do Large Language Models Know What They Are Capable Of?",
+          "year": 2025,
+          "source": "arXiv"
+        },
+        {
+          "doc_id": "af:zFwie6AoPyqGmMSsc",
+          "title": "[AN #147]: An overview of the interpretability landscape",
+          "year": 2021,
+          "source": "AF"
+        },
+        {
+          "doc_id": "arxiv:2610.21244",
+          "title": "System1-Arena: Which Decisions Can Be Left to System 1?",
+          "year": 2026,
+          "source": "arXiv"
+        },
+        {
+          "doc_id": "lw:H4C24LScPCMrMKkHg",
+          "title": "AI is advancing fast",
+          "year": 2025,
+          "source": "LW"
+        },
+        {
+          "doc_id": "arxiv:2607.20268",
+          "title": "PoTRE: Test-Time Reasoning inspired by Cognitive Heterogeneity",
+          "year": 2026,
+          "source": "arXiv"
+        },
+        {
+          "doc_id": "arxiv:2504.02810",
+          "title": "Generative Evaluation of Complex Reasoning in Large Language Models",
+          "year": 2025,
+          "source": "arXiv"
+        },
+        {
+          "doc_id": "arxiv:2503.05788",
+          "title": "Emergent Abilities in Large Language Models: A Survey",
+          "year": 2025,
+          "source": "arXiv"
+        },
+        {
+          "doc_id": "arxiv:2502.03387",
+          "title": "LIMO: Less is More for Reasoning",
+          "year": 2025,
+          "source": "arXiv"
+        },
+        {
+          "doc_id": "lw:zGyzyJJkTxbhReZP7",
+          "title": "AI #166: Google Sells Out",
+          "year": 2026,
+          "source": "LW"
+        },
+        {
+          "doc_id": "arxiv:2407.11511",
+          "title": "Multi-Step Reasoning with Large Language Models, a Survey",
+          "year": 2024,
+          "source": "arXiv"
+        },
+        {
+          "doc_id": "lw:756HbyEBkL3xLSe7b",
+          "title": "DeepMind’s generalist AI, Gato: A non-technical explainer",
+          "year": 2022,
+          "source": "LW"
+        },
+        {
+          "doc_id": "lw:mmxPbFz7wvthvHCxq",
+          "title": "Sparks of Artificial General Intelligence: Early experiments with GPT-4 | Microsoft Research",
+          "year": 2023,
+          "source": "LW"
+        }
+      ],
+      "source_mix": {
+        "arXiv": 7479,
+        "AF": 896,
+        "LW": 609,
+        "EAF": 81
+      },
+      "year_mix": {
+        "2003": 4,
+        "2007": 2,
+        "2008": 1,
+        "2009": 1,
+        "2010": 4,
+        "2011": 7,
+        "2012": 9,
+        "2013": 10,
+        "2014": 9,
+        "2015": 17,
+        "2016": 45,
+        "2017": 70,
+        "2018": 199,
+        "2019": 236,
+        "2020": 330,
+        "2021": 594,
+        "2022": 658,
+        "2023": 947,
+        "2024": 1333,
+        "2025": 2195,
+        "2026": 2394
+      }
+    },
+    {
+      "cluster": 4,
+      "label": "AI governance",
+      "label_source": "paper",
+      "kmeans_id": 1,
+      "n": 10038,
+      "share_of_docs": 0.2511,
+      "paper_similarity": {
+        "agent alignment": 0.0752,
+        "alignment foundations": 0.09,
+        "tool alignment": 0.1942,
+        "AI governance": 0.5817,
+        "value alignment": 0.2877
+      },
+      "matched_paper_cluster": {
+        "cluster": 4,
+        "label": "AI governance",
+        "similarity": 0.5817,
+        "similarity_chance": 0.2511
+      },
+      "keeps_paper_label": true,
+      "top_authors": [
+        [
+          "Zvi",
+          174
+        ],
+        [
+          "Dan H",
+          82
+        ],
+        [
+          "S. Armstrong",
+          71
+        ],
+        [
+          "80000 Hours",
+          65
+        ],
+        [
+          "R. Shah",
+          61
+        ],
+        [
+          "Z. Stein-Perlman",
+          57
+        ],
+        [
+          "S. Byrnes",
+          50
+        ],
+        [
+          "J. Carlsmith",
+          47
+        ],
+        [
+          "D. Kokotajlo",
+          42
+        ],
+        [
+          "C. Leong",
+          41
+        ]
+      ],
+      "top_words": [
+        [
+          "system",
+          7174
+        ],
+        [
+          "safety",
+          5080
+        ],
+        [
+          "risk",
+          4371
+        ],
+        [
+          "alignment",
+          3361
+        ],
+        [
+          "work",
+          3299
+        ],
+        [
+          "people",
+          3198
+        ],
+        [
+          "think",
+          3047
+        ],
+        [
+          "AGI",
+          2939
+        ],
+        [
+          "research",
+          2774
+        ],
+        [
+          "artificial intelligence",
+          2626
+        ],
+        [
+          "humans",
+          2448
+        ],
+        [
+          "make",
+          2260
+        ],
+        [
+          "agents",
+          2108
+        ],
+        [
+          "might",
+          2089
+        ],
+        [
+          "future",
+          2048
+        ],
+        [
+          "development",
+          2037
+        ],
+        [
+          "question",
+          2035
+        ],
+        [
+          "may",
+          1986
+        ],
+        [
+          "use",
+          1979
+        ],
+        [
+          "time",
+          1972
+        ],
+        [
+          "new",
+          1967
+        ],
+        [
+          "value",
+          1961
+        ],
+        [
+          "way",
+          1947
+        ],
+        [
+          "need",
+          1936
+        ],
+        [
+          "even",
+          1859
+        ],
+        [
+          "world",
+          1796
+        ],
+        [
+          "framework",
+          1772
+        ],
+        [
+          "first",
+          1741
+        ],
+        [
+          "capabilities",
+          1689
+        ],
+        [
+          "governance",
+          1638
+        ]
+      ],
+      "titles_nearest_centroid": [
+        {
+          "doc_id": "af:mJ5oNYnkYrd4sD5uE",
+          "title": "Clarifying some key hypotheses in AI alignment",
+          "year": 2019,
+          "source": "AF"
+        },
+        {
+          "doc_id": "lw:7Jr7matwXHj2Chugw",
+          "title": "Help keep AI under human control: Palisade Research 2026 fundraiser",
+          "year": 2025,
+          "source": "LW"
+        },
+        {
+          "doc_id": "lw:fzMJDo3mdzFQdik4R",
+          "title": "IABIED: Paradigm Confusion and Overconfidence",
+          "year": 2025,
+          "source": "LW"
+        },
+        {
+          "doc_id": "lw:8fTWD4H5CENe84vox",
+          "title": "Proposing the Conditional AI Safety Treaty (linkpost TIME)",
+          "year": 2024,
+          "source": "LW"
+        },
+        {
+          "doc_id": "lw:rjkmj9oZzZ8gaKkmK",
+          "title": "[Cross-post] Welcome to the Essay Meta",
+          "year": 2025,
+          "source": "LW"
+        },
+        {
+          "doc_id": "arxiv:2606.15708",
+          "title": "Artificial Intelligence Index Report 2026",
+          "year": 2026,
+          "source": "arXiv"
+        },
+        {
+          "doc_id": "eaf:uKSzxotix6ARBYijg",
+          "title": "When safety is dangerous: risks of an indefinite pause on AI development, and call for realistic alternatives",
+          "year": 2024,
+          "source": "EAF"
+        },
+        {
+          "doc_id": "lw:eAwjyddX6LoF7kvLj",
+          "title": "[linkpost] Better Without AI",
+          "year": 2023,
+          "source": "LW"
+        },
+        {
+          "doc_id": "eaf:caqjHNvAQc6B8auHM",
+          "title": "Summary: Existential risk from power-seeking AI by Joseph Carlsmith",
+          "year": 2023,
+          "source": "EAF"
+        },
+        {
+          "doc_id": "eaf:H9FGeyZZmnfrtFvtr",
+          "title": "The Real AI Threat: Comfortable Obsolescence",
+          "year": 2025,
+          "source": "EAF"
+        },
+        {
+          "doc_id": "lw:ALrJR2wacBBNBQnqD",
+          "title": "The argument for near-term human disempowerment through AI",
+          "year": 2024,
+          "source": "LW"
+        },
+        {
+          "doc_id": "lw:7sxR8qLG6rqDht6aR",
+          "title": "Friendly AI Research and Taskification",
+          "year": 2010,
+          "source": "LW"
+        },
+        {
+          "doc_id": "af:82f3o2SuS3pwaZt8Y",
+          "title": "Paper in Science: Managing extreme AI risks amid rapid progress",
+          "year": 2024,
+          "source": "AF"
+        },
+        {
+          "doc_id": "lw:wxTMxF35PkNawn8f9",
+          "title": "The Schumer Report on AI (RTFB)",
+          "year": 2024,
+          "source": "LW"
+        },
+        {
+          "doc_id": "lw:SfXEj4u32sWyHTCfL",
+          "title": "Updating the name of Open Philanthropy's AI program",
+          "year": 2025,
+          "source": "LW"
+        },
+        {
+          "doc_id": "af:bvdbx6tW9yxfxAJxe",
+          "title": "Catastrophic Risks from AI #1: Introduction",
+          "year": 2023,
+          "source": "AF"
+        },
+        {
+          "doc_id": "arxiv:2602.17753",
+          "title": "The 2025 AI Agent Index: Documenting Technical and Safety Features of Deployed Agentic AI Systems",
+          "year": 2026,
+          "source": "arXiv"
+        },
+        {
+          "doc_id": "arxiv:2006.14662",
+          "title": "The State of AI Ethics Report (June 2020)",
+          "year": 2020,
+          "source": "arXiv"
+        },
+        {
+          "doc_id": "eaf:aYg2ceChLMRbwqkyQ",
+          "title": "AI Research Considerations for Human\nExistential Safety (ARCHES)",
+          "year": 2020,
+          "source": "EAF"
+        },
+        {
+          "doc_id": "lw:9jd5enh9uCnbtfKwd",
+          "title": "Introducing WAIT to Save Humanity",
+          "year": 2025,
+          "source": "LW"
+        }
+      ],
+      "source_mix": {
+        "LW": 4206,
+        "arXiv": 3063,
+        "EAF": 1636,
+        "AF": 1133
+      },
+      "year_mix": {
+        "2008": 6,
+        "2010": 8,
+        "2011": 4,
+        "2012": 11,
+        "2013": 11,
+        "2014": 14,
+        "2015": 30,
+        "2016": 36,
+        "2017": 63,
+        "2018": 128,
+        "2019": 202,
+        "2020": 341,
+        "2021": 470,
+        "2022": 1034,
+        "2023": 1698,
+        "2024": 1394,
+        "2025": 2269,
+        "2026": 2319
+      }
+    },
+    {
+      "cluster": 6,
+      "label": "LLM agent safety and security (new)",
+      "label_source": "config",
+      "kmeans_id": 3,
+      "n": 7222,
+      "share_of_docs": 0.1806,
+      "paper_similarity": {
+        "agent alignment": 0.0083,
+        "alignment foundations": 0.0083,
+        "tool alignment": 0.1032,
+        "AI governance": 0.041,
+        "value alignment": 0.0299
+      },
+      "matched_paper_cluster": {
+        "cluster": 5,
+        "label": "value alignment",
+        "similarity": 0.0299,
+        "similarity_chance": 0.1806
+      },
+      "keeps_paper_label": false,
+      "top_authors": [
+        [
+          "Y. Liu",
+          35
+        ],
+        [
+          "Zvi",
+          33
+        ],
+        [
+          "D. Song",
+          28
+        ],
+        [
+          "B. Li",
+          26
+        ],
+        [
+          "X. Hu",
+          25
+        ],
+        [
+          "D. Liu",
+          23
+        ],
+        [
+          "J. Zhang",
+          22
+        ],
+        [
+          "J. Shao",
+          20
+        ],
+        [
+          "R. Greenblatt",
+          20
+        ],
+        [
+          "Buck",
+          19
+        ]
+      ],
+      "top_words": [
+        [
+          "system",
+          5848
+        ],
+        [
+          "LLM",
+          4613
+        ],
+        [
+          "agents",
+          3946
+        ],
+        [
+          "task",
+          3780
+        ],
+        [
+          "framework",
+          3146
+        ],
+        [
+          "benchmark",
+          2598
+        ],
+        [
+          "safety",
+          2481
+        ],
+        [
+          "tool",
+          2418
+        ],
+        [
+          "reasoning",
+          2272
+        ],
+        [
+          "Large Language",
+          2252
+        ],
+        [
+          "evaluation",
+          2215
+        ],
+        [
+          "across",
+          2211
+        ],
+        [
+          "data",
+          2085
+        ],
+        [
+          "introduce",
+          2052
+        ],
+        [
+          "multi",
+          1922
+        ],
+        [
+          "agentic",
+          1884
+        ],
+        [
+          "code",
+          1873
+        ],
+        [
+          "based",
+          1862
+        ],
+        [
+          "security",
+          1822
+        ],
+        [
+          "action",
+          1797
+        ],
+        [
+          "using",
+          1780
+        ],
+        [
+          "execution",
+          1717
+        ],
+        [
+          "work",
+          1687
+        ],
+        [
+          "failure",
+          1667
+        ],
+        [
+          "state",
+          1628
+        ],
+        [
+          "behavior",
+          1605
+        ],
+        [
+          "architecture",
+          1598
+        ],
+        [
+          "design",
+          1579
+        ],
+        [
+          "context",
+          1574
+        ],
+        [
+          "present",
+          1567
+        ]
+      ],
+      "titles_nearest_centroid": [
+        {
+          "doc_id": "arxiv:2608.28490",
+          "title": "LLM-Based Agents for Software and Systems Security: Approaches, Applications, and Assessment",
+          "year": 2026,
+          "source": "arXiv"
+        },
+        {
+          "doc_id": "arxiv:2606.02965",
+          "title": "Designing for Doubt: The Case for Informed Abstention in Autonomous Agents",
+          "year": 2026,
+          "source": "arXiv"
+        },
+        {
+          "doc_id": "arxiv:2507.06134",
+          "title": "OpenAgentSafety: A Comprehensive Framework for Evaluating Real-World AI Agent Safety",
+          "year": 2025,
+          "source": "arXiv"
+        },
+        {
+          "doc_id": "arxiv:2507.22358",
+          "title": "Magentic-UI: Towards Human-in-the-loop Agentic Systems",
+          "year": 2025,
+          "source": "arXiv"
+        },
+        {
+          "doc_id": "arxiv:2608.11274",
+          "title": "Agent Safety Should Be a Runtime Contract",
+          "year": 2026,
+          "source": "arXiv"
+        },
+        {
+          "doc_id": "arxiv:2605.23989",
+          "title": "Towards trustworthy agentic AI: a comprehensive survey of safety, robustness, privacy, and system security",
+          "year": 2026,
+          "source": "arXiv"
+        },
+        {
+          "doc_id": "arxiv:2608.19674",
+          "title": "Escaping the Quicksand: A Call to Arms",
+          "year": 2026,
+          "source": "arXiv"
+        },
+        {
+          "doc_id": "arxiv:2606.04990",
+          "title": "From Agent Traces to Trust: A Survey of Evidence Tracing and Execution Provenance in LLM Agents",
+          "year": 2026,
+          "source": "arXiv"
+        },
+        {
+          "doc_id": "arxiv:2606.07682",
+          "title": "SWE-Marathon: Can Agents Autonomously Complete Ultra-Long-Horizon Software Work?",
+          "year": 2026,
+          "source": "arXiv"
+        },
+        {
+          "doc_id": "arxiv:2604.12986",
+          "title": "Parallax: Why AI Agents That Think Must Never Act",
+          "year": 2026,
+          "source": "arXiv"
+        },
+        {
+          "doc_id": "arxiv:2607.20982",
+          "title": "GuardianAgentBench: Where Agents Fail and How to Guard Them",
+          "year": 2026,
+          "source": "arXiv"
+        },
+        {
+          "doc_id": "arxiv:2606.30306",
+          "title": "Always-OnAgents:A Survey of Persistent Memory, State, and Governance in LLMAgents",
+          "year": 2026,
+          "source": "arXiv"
+        },
+        {
+          "doc_id": "arxiv:2506.23844",
+          "title": "A Survey on Autonomy-Induced Security Risks in Large Model-Based Agents",
+          "year": 2025,
+          "source": "arXiv"
+        },
+        {
+          "doc_id": "arxiv:2610.00015",
+          "title": "From Proposal to Verified Effect: Praxa, an Evidence-Bound Harness for Governed AI Agent Execution",
+          "year": 2026,
+          "source": "arXiv"
+        },
+        {
+          "doc_id": "arxiv:2608.26867",
+          "title": "BekchiAI: Measuring, Observing, and Controlling LLM Agents in One Click",
+          "year": 2026,
+          "source": "arXiv"
+        },
+        {
+          "doc_id": "arxiv:2507.20526",
+          "title": "Security Challenges in AI Agent Deployment: Insights from a Large Scale Public Competition",
+          "year": 2025,
+          "source": "arXiv"
+        },
+        {
+          "doc_id": "arxiv:2609.00015",
+          "title": "OpenAgentFlow: Enabling System-Wide Safety Boundaries for Heterogeneous AI Agent Fleets",
+          "year": 2026,
+          "source": "arXiv"
+        },
+        {
+          "doc_id": "arxiv:2605.13940",
+          "title": "AgentTrap: Measuring Runtime Trust Failures in Third-Party Agent Skills",
+          "year": 2026,
+          "source": "arXiv"
+        },
+        {
+          "doc_id": "arxiv:2608.10669",
+          "title": "REDAgentBench: Executable Red Teaming and Faithful Measurement of LLM Agent Systems",
+          "year": 2026,
+          "source": "arXiv"
+        },
+        {
+          "doc_id": "arxiv:2607.21835",
+          "title": "ToolGuardian: Declarative Security for AI Agent-Tool Interactions",
+          "year": 2026,
+          "source": "arXiv"
+        }
+      ],
+      "source_mix": {
+        "arXiv": 6296,
+        "LW": 592,
+        "AF": 240,
+        "EAF": 94
+      },
+      "year_mix": {
+        "2003": 4,
+        "2006": 3,
+        "2008": 3,
+        "2009": 2,
+        "2010": 9,
+        "2011": 11,
+        "2012": 9,
+        "2013": 15,
+        "2014": 14,
+        "2015": 17,
+        "2016": 19,
+        "2017": 23,
+        "2018": 43,
+        "2019": 69,
+        "2020": 118,
+        "2021": 143,
+        "2022": 178,
+        "2023": 288,
+        "2024": 486,
+        "2025": 1515,
+        "2026": 4253
+      }
+    }
+  ]
+}

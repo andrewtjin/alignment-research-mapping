@@ -1,0 +1,36 @@
+cluster,label,n,paper_n,rank,researcher,articles,paper_researcher,paper_articles,label_ambiguous
+1,agent alignment,5173,567.0,1,P. Abbeel,99,S. Levine,55.0,
+1,agent alignment,5173,567.0,2,S. Levine,86,P. Abbeel,34.0,
+1,agent alignment,5173,567.0,3,A. Dragan,65,A. Dragan,29.0,
+1,agent alignment,5173,567.0,4,R. Shah,52,S. Russell,23.0,
+1,agent alignment,5173,567.0,5,C. Finn,42,S. Armstrong,22.0,
+2,alignment foundations,5300,988.0,1,S. Armstrong,233,S. Armstrong,154.0,
+2,alignment foundations,5300,988.0,2,A. Demski,111,S. Garrabrant,95.0,
+2,alignment foundations,5300,988.0,3,J. Wentworth,109,A. Demski,94.0,
+2,alignment foundations,5300,988.0,4,S. Garrabrant,105,J. Wentworth,57.0,
+2,alignment foundations,5300,988.0,5,Diffractor,56,Diffractor,44.0,
+3,tool alignment,6328,593.0,1,R. Shah,64,J. Steinhardt,20.0,"cluster 7 is about as close or closer to paper tool alignment (0.241 vs 0.246), and its top 5 hold more of the paper's tool alignment researchers (D. Hendrycks, J. Steinhardt; this cluster's top 5 hold 0)"
+3,tool alignment,6328,593.0,2,N. Nanda,56,D. Hendrycks,17.0,"cluster 7 is about as close or closer to paper tool alignment (0.241 vs 0.246), and its top 5 hold more of the paper's tool alignment researchers (D. Hendrycks, J. Steinhardt; this cluster's top 5 hold 0)"
+3,tool alignment,6328,593.0,3,E. Perez,37,E. Hubinger,14.0,"cluster 7 is about as close or closer to paper tool alignment (0.241 vs 0.246), and its top 5 hold more of the paper's tool alignment researchers (D. Hendrycks, J. Steinhardt; this cluster's top 5 hold 0)"
+3,tool alignment,6328,593.0,4,Y. Liu,33,P. Christiano,13.0,"cluster 7 is about as close or closer to paper tool alignment (0.241 vs 0.246), and its top 5 hold more of the paper's tool alignment researchers (D. Hendrycks, J. Steinhardt; this cluster's top 5 hold 0)"
+3,tool alignment,6328,593.0,5,Zvi,33,P. Kohli,11.0,"cluster 7 is about as close or closer to paper tool alignment (0.241 vs 0.246), and its top 5 hold more of the paper's tool alignment researchers (D. Hendrycks, J. Steinhardt; this cluster's top 5 hold 0)"
+4,AI governance,6427,383.0,1,Zvi,107,D. Kokotajlo,21.0,"cluster 5 is about as close or closer to paper AI governance (0.364 vs 0.323), and its top 5 hold more of the paper's AI governance researchers (S. Armstrong; this cluster's top 5 hold 0)"
+4,AI governance,6427,383.0,2,Dan H,75,A. Dafoe,19.0,"cluster 5 is about as close or closer to paper AI governance (0.364 vs 0.323), and its top 5 hold more of the paper's AI governance researchers (S. Armstrong; this cluster's top 5 hold 0)"
+4,AI governance,6427,383.0,3,Z. Stein-Perlman,51,G. Worley,11.0,"cluster 5 is about as close or closer to paper AI governance (0.364 vs 0.323), and its top 5 hold more of the paper's AI governance researchers (S. Armstrong; this cluster's top 5 hold 0)"
+4,AI governance,6427,383.0,4,Buck,38,J. Clark,10.0,"cluster 5 is about as close or closer to paper AI governance (0.364 vs 0.323), and its top 5 hold more of the paper's AI governance researchers (S. Armstrong; this cluster's top 5 hold 0)"
+4,AI governance,6427,383.0,5,C. Katzke,37,S. Armstrong,9.0,"cluster 5 is about as close or closer to paper AI governance (0.364 vs 0.323), and its top 5 hold more of the paper's AI governance researchers (S. Armstrong; this cluster's top 5 hold 0)"
+5,value alignment,6902,670.0,1,Zvi,118,S. Armstrong,54.0,closest to paper AI governance (similarity 0.364 vs 0.362 for paper value alignment)
+5,value alignment,6902,670.0,2,S. Armstrong,116,S. Byrnes,32.0,closest to paper AI governance (similarity 0.364 vs 0.362 for paper value alignment)
+5,value alignment,6902,670.0,3,S. Byrnes,77,P. Christiano,29.0,closest to paper AI governance (similarity 0.364 vs 0.362 for paper value alignment)
+5,value alignment,6902,670.0,4,R. Shah,63,R. Ngo,25.0,closest to paper AI governance (similarity 0.364 vs 0.362 for paper value alignment)
+5,value alignment,6902,670.0,5,J. Carlsmith,45,R. Shah,25.0,closest to paper AI governance (similarity 0.364 vs 0.362 for paper value alignment)
+6,LLM agent safety and security (new),5974,,1,Y. Liu,28,,,
+6,LLM agent safety and security (new),5974,,2,Zvi,26,,,
+6,LLM agent safety and security (new),5974,,3,D. Song,23,,,
+6,LLM agent safety and security (new),5974,,4,X. Hu,22,,,
+6,LLM agent safety and security (new),5974,,5,D. Liu,21,,,
+7,deep learning and robustness (new),3875,,1,N. Nanda,27,,,
+7,deep learning and robustness (new),3875,,2,R. Shah,27,,,
+7,deep learning and robustness (new),3875,,3,D. Hendrycks,26,,,
+7,deep learning and robustness (new),3875,,4,J. Steinhardt,19,,,
+7,deep learning and robustness (new),3875,,5,B. Li,15,,,

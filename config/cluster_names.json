@@ -1,0 +1,23 @@
+{
+  "_about": "Names of clusters that do not keep a paper (Table 2) label. Fill runs.<run>.k<k> = {\"assignment\": \"<assignment_hash>\", \"names\": {\"<cluster number>\": \"<name>\"}} after reading outputs/<run dir>/cluster_evidence.md; both values are printed there. Names are shown as '<name> (new)'. An entry whose assignment hash no longer matches the clustering stops the run (rename or remove it). See src/armap/naming.py.",
+  "runs": {
+    "faithful_2022": {},
+    "faithful_extended": {
+      "k5": {
+        "assignment": "b004d862db",
+        "names": {
+          "6": "LLM agent safety and security"
+        }
+      }
+    },
+    "faithful_extended_elbow": {
+      "k7": {
+        "assignment": "b197ce0597",
+        "names": {
+          "6": "LLM agent safety and security",
+          "7": "deep learning and robustness"
+        }
+      }
+    }
+  }
+}

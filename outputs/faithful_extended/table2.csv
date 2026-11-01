@@ -1,0 +1,26 @@
+cluster,label,n,paper_n,rank,researcher,articles,paper_researcher,paper_articles,label_ambiguous
+1,agent alignment,5963,567.0,1,P. Abbeel,102,S. Levine,55.0,
+1,agent alignment,5963,567.0,2,S. Levine,86,P. Abbeel,34.0,
+1,agent alignment,5963,567.0,3,A. Dragan,68,A. Dragan,29.0,
+1,agent alignment,5963,567.0,4,R. Shah,64,S. Russell,23.0,
+1,agent alignment,5963,567.0,5,C. Finn,43,S. Armstrong,22.0,
+2,alignment foundations,7691,988.0,1,S. Armstrong,299,S. Armstrong,154.0,
+2,alignment foundations,7691,988.0,2,J. Wentworth,128,S. Garrabrant,95.0,
+2,alignment foundations,7691,988.0,3,A. Demski,127,A. Demski,94.0,
+2,alignment foundations,7691,988.0,4,S. Garrabrant,107,J. Wentworth,57.0,
+2,alignment foundations,7691,988.0,5,J. Taylor,58,Diffractor,44.0,
+3,tool alignment,9065,593.0,1,R. Shah,97,J. Steinhardt,20.0,
+3,tool alignment,9065,593.0,2,N. Nanda,79,D. Hendrycks,17.0,
+3,tool alignment,9065,593.0,3,Zvi,48,E. Hubinger,14.0,
+3,tool alignment,9065,593.0,4,E. Hubinger,43,P. Christiano,13.0,
+3,tool alignment,9065,593.0,5,D. Hendrycks,41,P. Kohli,11.0,
+4,AI governance,10038,383.0,1,Zvi,174,D. Kokotajlo,21.0,its top 5 hold 2 of paper value alignment's top 5 and 1 of paper AI governance's
+4,AI governance,10038,383.0,2,Dan H,82,A. Dafoe,19.0,its top 5 hold 2 of paper value alignment's top 5 and 1 of paper AI governance's
+4,AI governance,10038,383.0,3,S. Armstrong,71,G. Worley,11.0,its top 5 hold 2 of paper value alignment's top 5 and 1 of paper AI governance's
+4,AI governance,10038,383.0,4,80000 Hours,65,J. Clark,10.0,its top 5 hold 2 of paper value alignment's top 5 and 1 of paper AI governance's
+4,AI governance,10038,383.0,5,R. Shah,61,S. Armstrong,9.0,its top 5 hold 2 of paper value alignment's top 5 and 1 of paper AI governance's
+6,LLM agent safety and security (new),7222,,1,Y. Liu,35,,,
+6,LLM agent safety and security (new),7222,,2,Zvi,33,,,
+6,LLM agent safety and security (new),7222,,3,D. Song,28,,,
+6,LLM agent safety and security (new),7222,,4,B. Li,26,,,
+6,LLM agent safety and security (new),7222,,5,X. Hu,25,,,

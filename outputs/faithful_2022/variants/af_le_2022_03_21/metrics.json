@@ -1,0 +1,483 @@
+{
+  "n_docs": 2959,
+  "n_by_group": {
+    "AF": 2001,
+    "arXiv": 958
+  },
+  "year_range": [
+    2008,
+    2022
+  ],
+  "elbow_inertia": {
+    "1": 380115.9375,
+    "2": 354203.59375,
+    "3": 336874.34375,
+    "4": 324444.71875,
+    "5": 318429.5625,
+    "6": 312704.5,
+    "7": 307663.34375,
+    "8": 303815.0625,
+    "9": 299949.78125,
+    "10": 297243.8125,
+    "11": 294390.8125,
+    "12": 292308.0,
+    "13": 290145.3125,
+    "14": 287667.59375,
+    "15": 285809.8125,
+    "16": 283996.84375,
+    "17": 282301.0,
+    "18": 280487.25,
+    "19": 278919.09375,
+    "20": 277159.375
+  },
+  "elbow_knee_max_chord_distance": 6,
+  "k": 5,
+  "cluster_sizes": {
+    "1": 483,
+    "2": 507,
+    "3": 597,
+    "4": 684,
+    "5": 688
+  },
+  "cluster_labels": {
+    "1": "agent alignment",
+    "2": "alignment foundations",
+    "3": "tool alignment",
+    "4": "AI governance",
+    "5": "value alignment"
+  },
+  "cluster_label_source": {
+    "1": "paper",
+    "2": "paper",
+    "3": "paper",
+    "4": "paper",
+    "5": "paper"
+  },
+  "label_threshold": 0.15,
+  "cluster_label_ambiguous": {
+    "5": "closest to paper alignment foundations (similarity 0.382 vs 0.265 for paper value alignment); cluster 4 is about as close or closer to paper value alignment (0.311 vs 0.265), and its top 5 hold more of the paper's value alignment researchers (P. Christiano, R. Ngo, R. Shah, S. Armstrong; this cluster's top 5 hold 1)",
+    "4": "its top 5 hold 4 of paper value alignment's top 5 and 2 of paper AI governance's"
+  },
+  "paper_labels_kept": 5,
+  "assignment_hash": "91b0d5512e",
+  "kmeans_to_paper_mapping": {
+    "0": 2,
+    "1": 1,
+    "2": 5,
+    "3": 3,
+    "4": 4
+  },
+  "kmeans_to_cluster": {
+    "0": 2,
+    "1": 1,
+    "2": 5,
+    "3": 3,
+    "4": 4
+  },
+  "mapping_similarity": {
+    "0": 0.4511,
+    "1": 0.7291,
+    "2": 0.265,
+    "3": 0.6439,
+    "4": 0.6055
+  },
+  "mapping_similarity_matrix": [
+    [
+      0.0227,
+      0.4511,
+      0.0465,
+      0.0216,
+      0.0828
+    ],
+    [
+      0.7291,
+      0.0464,
+      0.1124,
+      0.0368,
+      0.1748
+    ],
+    [
+      0.0854,
+      0.3815,
+      0.0824,
+      0.1956,
+      0.265
+    ],
+    [
+      0.0989,
+      0.0517,
+      0.6439,
+      0.1405,
+      0.166
+    ],
+    [
+      0.0639,
+      0.0693,
+      0.1148,
+      0.6055,
+      0.3115
+    ]
+  ],
+  "gini": {
+    "1": 0.3051,
+    "2": 0.6071,
+    "3": 0.2864,
+    "4": 0.3813,
+    "5": 0.5385
+  },
+  "source_share": {
+    "1": {
+      "AF": 0.412,
+      "arXiv": 0.588
+    },
+    "2": {
+      "AF": 0.86,
+      "arXiv": 0.14
+    },
+    "3": {
+      "AF": 0.5327,
+      "arXiv": 0.4673
+    },
+    "4": {
+      "AF": 0.6433,
+      "arXiv": 0.3567
+    },
+    "5": {
+      "AF": 0.8837,
+      "arXiv": 0.1163
+    }
+  },
+  "top_authors": {
+    "1": [
+      [
+        "Rohin Shah",
+        52
+      ],
+      [
+        "Sergey Levine",
+        30
+      ],
+      [
+        "Stuart Armstrong",
+        29
+      ],
+      [
+        "Anca D. Dragan",
+        25
+      ],
+      [
+        "Pieter Abbeel",
+        16
+      ]
+    ],
+    "2": [
+      [
+        "Scott Garrabrant",
+        68
+      ],
+      [
+        "John Wentworth",
+        50
+      ],
+      [
+        "Stuart Armstrong",
+        44
+      ],
+      [
+        "Abram Demski",
+        42
+      ],
+      [
+        "Diffractor",
+        35
+      ]
+    ],
+    "3": [
+      [
+        "Rohin Shah",
+        68
+      ],
+      [
+        "Paul Christiano",
+        23
+      ],
+      [
+        "Evan Hubinger",
+        21
+      ],
+      [
+        "Jacob Steinhardt",
+        16
+      ],
+      [
+        "Dan Hendrycks",
+        12
+      ]
+    ],
+    "4": [
+      [
+        "Rohin Shah",
+        64
+      ],
+      [
+        "Stuart Armstrong",
+        39
+      ],
+      [
+        "Paul Christiano",
+        25
+      ],
+      [
+        "Richard Ngo",
+        22
+      ],
+      [
+        "G Gordon Worley III",
+        17
+      ]
+    ],
+    "5": [
+      [
+        "Stuart Armstrong",
+        142
+      ],
+      [
+        "Abram Demski",
+        44
+      ],
+      [
+        "Alex Turner",
+        32
+      ],
+      [
+        "Scott Garrabrant",
+        23
+      ],
+      [
+        "John Wentworth",
+        20
+      ]
+    ]
+  },
+  "n_researchers": 3098,
+  "researchers_over_60": {
+    "Stuart Armstrong": 262,
+    "Rohin Shah": 201,
+    "Scott Garrabrant": 101,
+    "Abram Demski": 98,
+    "John Wentworth": 81,
+    "Paul Christiano": 75
+  },
+  "researchers_per_article": {
+    "AF": {
+      "median": 1.0,
+      "max": 1,
+      "share_1_to_4": 1.0,
+      "n_over_60": 0
+    },
+    "arXiv": {
+      "median": 3.0,
+      "max": 59,
+      "share_1_to_4": 0.6921,
+      "n_over_60": 0
+    }
+  },
+  "stability": {},
+  "paper_agreement": {
+    "sizes": {
+      "1": {
+        "paper": 567,
+        "ours": 483,
+        "diff": -84
+      },
+      "2": {
+        "paper": 988,
+        "ours": 507,
+        "diff": -481
+      },
+      "3": {
+        "paper": 593,
+        "ours": 597,
+        "diff": 4
+      },
+      "4": {
+        "paper": 383,
+        "ours": 684,
+        "diff": 301
+      },
+      "5": {
+        "paper": 670,
+        "ours": 688,
+        "diff": 18
+      }
+    },
+    "size_mean_abs_error": 177.6,
+    "size_mean_abs_pct_error": 0.29090041418123047,
+    "top5_overlap": {
+      "1": [
+        "a dragan",
+        "p abbeel",
+        "s armstrong",
+        "s levine"
+      ],
+      "2": [
+        "a demski",
+        "diffractor",
+        "j wentworth",
+        "s armstrong",
+        "s garrabrant"
+      ],
+      "3": [
+        "d hendrycks",
+        "e hubinger",
+        "j steinhardt",
+        "p christiano"
+      ],
+      "4": [
+        "g worley",
+        "s armstrong"
+      ],
+      "5": [
+        "s armstrong"
+      ]
+    },
+    "top5_overlap_total": 16,
+    "gini": {
+      "1": 0.3051,
+      "2": 0.6071,
+      "3": 0.2864,
+      "4": 0.3813,
+      "5": 0.5385
+    },
+    "gini_order": [
+      2,
+      5,
+      4,
+      1,
+      3
+    ],
+    "gini_foundations_highest": true,
+    "gini_foundations_then_value": true,
+    "gini_spearman_vs_paper": 1.0,
+    "arxiv_share": {
+      "1": 0.588,
+      "2": 0.14,
+      "3": 0.4673,
+      "4": 0.3567,
+      "5": 0.1163
+    },
+    "share_side_matches": {
+      "1": true,
+      "2": true,
+      "3": false,
+      "4": true,
+      "5": true
+    },
+    "share_side_matches_n": 4,
+    "unmatched_paper_clusters": [],
+    "score": 0.7873
+  },
+  "params": {
+    "k": 5,
+    "n_neighbors": 250,
+    "seed": 42,
+    "kmeans_n_init": 10,
+    "stability_seeds": [],
+    "umap_stability_max_docs": null
+  },
+  "input": "data/interim/v1_docs.parquet",
+  "set": "af_le_2022_03_21",
+  "set_rule": "(a) AF <= 2022-03-21 non-event + level-0 + classifier-added pos",
+  "admission_route_counts": {
+    "v1_af": 2001,
+    "v1_level0": 602,
+    "v1_classifier_pos": 356
+  },
+  "embedding_precision": "fp32",
+  "fig3_years": [
+    2015,
+    2021
+  ],
+  "cluster_route_share": {
+    "1": {
+      "v1_af": 0.412,
+      "v1_classifier_pos": 0.1843,
+      "v1_level0": 0.4037
+    },
+    "2": {
+      "v1_af": 0.86,
+      "v1_classifier_pos": 0.1026,
+      "v1_level0": 0.0375
+    },
+    "3": {
+      "v1_af": 0.5327,
+      "v1_classifier_pos": 0.057,
+      "v1_level0": 0.4104
+    },
+    "4": {
+      "v1_af": 0.6433,
+      "v1_classifier_pos": 0.1944,
+      "v1_level0": 0.1623
+    },
+    "5": {
+      "v1_af": 0.8837,
+      "v1_classifier_pos": 0.0698,
+      "v1_level0": 0.0465
+    }
+  },
+  "mapping_alternative_top5_names": {
+    "mapping": {
+      "0": 2,
+      "1": 1,
+      "2": 4,
+      "3": 3,
+      "4": 5
+    },
+    "overlap_total": 18,
+    "overlap_matrix": [
+      [
+        1,
+        5,
+        0,
+        1,
+        1
+      ],
+      [
+        4,
+        1,
+        0,
+        1,
+        2
+      ],
+      [
+        1,
+        4,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        4,
+        0,
+        2
+      ],
+      [
+        1,
+        1,
+        1,
+        2,
+        4
+      ]
+    ],
+    "same_as_headline": false,
+    "cluster_sizes": {
+      "1": 483,
+      "2": 507,
+      "3": 597,
+      "4": 688,
+      "5": 684
+    }
+  }
+}

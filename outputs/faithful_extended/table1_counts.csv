@@ -1,0 +1,9 @@
+source,admission_route,paper_count,our_count,diff,v1_2022,scrape_2026,alignmentforum,lesswrong,eaforum,arxiv,note
+alignmentforum.org,v1_af,2138,2127,-11,2127,0,2127,0,0,0,"v1 AF posts, non-event"
+alignmentforum.org (new members),af_member_new,,2549,,152,2397,2397,152,0,0,"AF posts not in v1 as AF posts (scraped AF, or v1 LessWrong records of posts now on AF), non-event"
+arXiv AI alignment research (level-0),v1_level0,707,602,-105,602,0,0,0,0,602,v1 curated level-0 papers
+arXiv.org/list/cs.AI (filtered),v1_classifier,4621,4415,-206,4415,0,0,0,0,4415,v1 classifier-added papers with confidence_score >= 0.75 (paper count: every classifier-added paper)
+arXiv (StampyAI curated),stampy_curated,,437,,39,398,0,0,0,437,StampyAI curated arXiv list (frozen 2023-11)
+"arXiv.org/list/cs.AI (filtered, to the cutoff)",classifier_csai,,20390,,14,20376,0,0,0,20390,"cs.AI papers to the cutoff, retrained paper classifier >= 0.75"
+lesswrong.com + EA Forum (filtered),classifier_forum,,9459,,749,8710,0,7388,2071,0,"AI-tagged LW (v1 + scraped) and EA Forum posts, not AF, classifier >= 0.75"
+total,all,2845,39979,37134,8098,31881,4524,7540,2071,25844,"paper: 2,138 AF + 707 level-0 analysed (3,201 clustered)"
